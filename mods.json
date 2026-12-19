@@ -8,9 +8,9 @@
       "version": "v1.0",
       "tag": "ACTION ROGUELIKE",
       "category": "other",
-      "poster": "/dinghai.jpg?v=hd",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/dinghai.jpg",
       "gallery": [
-        "/dinghai_hd.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/dinghai_hd.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/fb5b9015c1e6535e74ada686a43cc6b6b18486ce/ss_fb5b9015c1e6535e74ada686a43cc6b6b18486ce.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/515ec34724d555f112a52a3c9b7f67e21726efca/ss_515ec34724d555f112a52a3c9b7f67e21726efca.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/7566a73ca5826d75290c28c5446e4506cf15265a/ss_7566a73ca5826d75290c28c5446e4506cf15265a.1920x1080.jpg",
@@ -49,9 +49,9 @@
       "version": "v1.0",
       "tag": "INDIE SOULSLIKE",
       "category": "other",
-      "poster": "/false-hero.jpg?v=hd",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/false-hero.jpg",
       "gallery": [
-        "/false_hero_hd.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/false_hero_hd.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2538870/fb10ff8a26f5bb5df87d7c43e181b3650ccbbed2/ss_fb10ff8a26f5bb5df87d7c43e181b3650ccbbed2.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2538870/4b2ba84a0d9916c4b0e8e2ffc8bde2fa480c2c49/ss_4b2ba84a0d9916c4b0e8e2ffc8bde2fa480c2c49.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2538870/8bdd8a0cf48088fcc6ad10f44694c12d767deda8/ss_8bdd8a0cf48088fcc6ad10f44694c12d767deda8.1920x1080.jpg",
@@ -90,7 +90,7 @@
       "version": "v1.17.3 + DLC",
       "tag": "ACTION RPG",
       "category": "other",
-      "poster": "/elden-ring-sote.jpg?v=hd",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/elden-ring-sote.jpg",
       "gallery": [
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_c97bcad291f4f45d4be4594f34bd78921d961099.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_9769407281276d7fd76d6221fe83c05defb0b998.1920x1080.jpg",
@@ -131,9 +131,9 @@
       "version": "Base + DLC",
       "tag": "CO-OP SURVIVAL",
       "category": "other",
-      "poster": "/nightreign.jpg?v=hd",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nightreign.jpg",
       "gallery": [
-        "/nightreign_hd.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nightreign_hd.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/ss_0b9594934db8a1457c915e200f9d0d9b447a3df4.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/ss_1deefb0b7ea597f4227777239910b4990aa0cc77.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3531720/c50516d173a513f0fd7c567c4360c9552f4eaef6/ss_c50516d173a513f0fd7c567c4360c9552f4eaef6.1920x1080.jpg",
@@ -172,9 +172,9 @@
       "version": "v1.06 (Base)",
       "tag": "ACTION ADVENTURE",
       "category": "other",
-      "poster": "/sekiro_hd.jpg",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/sekiro_hd.jpg",
       "gallery": [
-        "/sekiro_hd.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/sekiro_hd.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg",
@@ -213,10 +213,10 @@
       "version": "v3.0.4",
       "tag": "MAJOR OVERHAUL",
       "category": "elden-ring",
-      "poster": "/nx_convergence.jpg",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_convergence.jpg",
       "gallery": [
-        "/nx_convergence.jpg",
-        "/Eden Ring The Convergence.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_convergence.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/Eden%20Ring%20The%20Convergence.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_dcdac9e4b26ac0ee5248bfd2967d764fd00cdb42.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_b51d116ccb4b033423d30f0c08c844767b3c013d.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_ef61b771ee6b269b1f0cb484233e07a0bfb5f81b.1920x1080.jpg"
@@ -252,9 +252,9 @@
       "version": "v3.6.8",
       "tag": "COMBAT OVERHAUL",
       "category": "elden-ring",
-      "poster": "/Elden Ring Golden Age.png",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/Elden%20Ring%20Golden%20Age.png",
       "gallery": [
-        "/Elden Ring Golden Age.png",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/Elden%20Ring%20Golden%20Age.png",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_c97bcad291f4f45d4be4594f34bd78921d961099.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_3c41384a24d86dddd58a8f61db77f9dc0bfda8b5.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_c27ceb209a6d3a215181b98e19dd8ab0632c4de3.1920x1080.jpg"
@@ -290,9 +290,9 @@
       "version": "v2.3.11.4",
       "tag": "HARDCORE OVERHAUL",
       "category": "elden-ring",
-      "poster": "/nx_reforged.jpg",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_reforged.jpg",
       "gallery": [
-        "/nx_reforged.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_reforged.jpg",
         "https://erreforged.com/files/promo/1AWorldReforged.jpg",
         "https://erreforged.com/files/promo/2NewAndEngagingCombat.jpg",
         "https://erreforged.com/files/promo/3FreedomOfChoice.jpg",
@@ -329,9 +329,9 @@
       "version": "v36.3",
       "tag": "HARDCORE OVERHAUL",
       "category": "elden-ring",
-      "poster": "/Tarnished edition.jpg",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/Tarnished%20edition.jpg",
       "gallery": [
-        "/Tarnished edition.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/Tarnished%20edition.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_e0316c76f8197405c1312d072b84331dd735d60b.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_9769407281276d7fd76d6221fe83c05defb0b998.1920x1080.jpg"
@@ -367,10 +367,10 @@
       "version": "Mới nhất",
       "tag": "BLOODBORNE PORT",
       "category": "elden-ring",
-      "poster": "/nx_graceborne.jpg",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_graceborne.jpg",
       "gallery": [
-        "/nx_graceborne.jpg",
-        "/GraceBorne.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_graceborne.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/GraceBorne.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_b51d116ccb4b033423d30f0c08c844767b3c013d.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_b1b91299d7e4b94201ac840aa64de54d9f5cb7f3.1920x1080.jpg"
       ],
@@ -404,9 +404,9 @@
       "version": "v0.4.1",
       "tag": "TOTAL COMBAT REMAKE",
       "category": "elden-ring",
-      "poster": "/er_shura.jpg?v=nexus",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/er_shura.jpg",
       "gallery": [
-        "/er_shura.jpg?v=nexus",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/er_shura.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_c97bcad291f4f45d4be4594f34bd78921d961099.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_dcdac9e4b26ac0ee5248bfd2967d764fd00cdb42.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_c27ceb209a6d3a215181b98e19dd8ab0632c4de3.1920x1080.jpg"
@@ -442,9 +442,9 @@
       "version": "v1.9.1",
       "tag": "FAST-PACED OVERHAUL",
       "category": "elden-ring",
-      "poster": "/er_vins.jpg?v=nexus",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/er_vins.jpg",
       "gallery": [
-        "/er_vins.jpg?v=nexus",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/er_vins.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_9769407281276d7fd76d6221fe83c05defb0b998.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_b51d116ccb4b033423d30f0c08c844767b3c013d.1920x1080.jpg"
@@ -479,12 +479,12 @@
       "version": "Mới nhất",
       "tag": "NIGHTREIGN OVERHAUL",
       "category": "elden-ring",
-      "poster": "/nr_vins.jpg?v=hd",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nr_vins.jpg",
       "gallery": [
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3531720/c50516d173a513f0fd7c567c4360c9552f4eaef6/ss_c50516d173a513f0fd7c567c4360c9552f4eaef6.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3531720/8bbf25f99120eba3cf31dea276f284cecce54496/ss_8bbf25f99120eba3cf31dea276f284cecce54496.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/ss_802cd66236d951fba204fb9980e2c0c9213a264c.1920x1080.jpg",
-        "/nightreign_hd.jpg"
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nightreign_hd.jpg"
       ],
       "features": [
         "Nightreign Mod",
@@ -516,9 +516,9 @@
       "version": "v15.1",
       "tag": "MEGA MERGE PACK",
       "category": "elden-ring",
-      "poster": "/er_frzn.jpg?v=nexus",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/er_frzn.jpg",
       "gallery": [
-        "/er_frzn.jpg?v=nexus",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/er_frzn.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_9769407281276d7fd76d6221fe83c05defb0b998.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_3c41384a24d86dddd58a8f61db77f9dc0bfda8b5.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_ef61b771ee6b269b1f0cb484233e07a0bfb5f81b.1920x1080.jpg"
@@ -554,9 +554,9 @@
       "version": "v2.0",
       "tag": "COMPLETE OVERHAUL",
       "category": "sekiro",
-      "poster": "/sk_malevolence.jpg?v=nexus",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/sk_malevolence.jpg",
       "gallery": [
-        "/sk_malevolence.jpg?v=nexus",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/sk_malevolence.jpg",
         "https://staticdelivery.nexusmods.com/mods/2763/images/1819/1819-1794359772-643800154.png",
         "https://staticdelivery.nexusmods.com/mods/2763/images/1819/1819-1794359773-1835602843.png",
         "https://staticdelivery.nexusmods.com/mods/2763/images/1819/1819-1794359784-1469012286.png",
@@ -593,9 +593,9 @@
       "version": "v0.17.4",
       "tag": "COMBAT OVERHAUL",
       "category": "sekiro",
-      "poster": "/sk_eternal_fire.jpg?v=nexus",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/sk_eternal_fire.jpg",
       "gallery": [
-        "/sk_eternal_fire.jpg?v=nexus",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/sk_eternal_fire.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg"
@@ -630,10 +630,10 @@
       "version": "Mới nhất",
       "tag": "HARDCORE OVERHAUL",
       "category": "sekiro",
-      "poster": "/nx_resurrection.jpg",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_resurrection.jpg",
       "gallery": [
-        "/nx_resurrection.jpg",
-        "/sekiro resurrection.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_resurrection.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/sekiro%20resurrection.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_1e6f5540866a5564d65df915c22fe1e57e336a6f.1920x1080.jpg"
       ],
@@ -668,10 +668,10 @@
       "version": "Mới nhất",
       "tag": "EXTREME OVERHAUL",
       "category": "sekiro",
-      "poster": "/nx_longmay.jpg",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_longmay.jpg",
       "gallery": [
-        "/nx_longmay.jpg",
-        "/Sekiro Long May.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_longmay.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/Sekiro%20Long%20May.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg"
       ],
@@ -705,10 +705,10 @@
       "version": "Mới nhất",
       "tag": "COMBAT ARTS",
       "category": "sekiro",
-      "poster": "/nx_eldenarts.jpg",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_eldenarts.jpg",
       "gallery": [
-        "/nx_eldenarts.jpg",
-        "/elden art.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_eldenarts.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/elden%20art.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_1e6f5540866a5564d65df915c22fe1e57e336a6f.1920x1080.jpg"
       ],
@@ -742,9 +742,9 @@
       "version": "Mới nhất",
       "tag": "BOSS OVERHAUL",
       "category": "sekiro",
-      "poster": "/inner demon.jpg",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/inner%20demon.jpg",
       "gallery": [
-        "/inner demon.jpg",
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/inner%20demon.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_1e6f5540866a5564d65df915c22fe1e57e336a6f.1920x1080.jpg"
