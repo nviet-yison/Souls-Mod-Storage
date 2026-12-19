@@ -552,15 +552,15 @@
     {
       "id": "nr_vins_vnm",
       "name": "Nightreign Vins",
-      "version": "Mới nhất",
+      "version": "v1.5.2",
       "tag": "NIGHTREIGN OVERHAUL",
       "category": "elden-ring",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nr_vins.jpg",
+      "poster": "https://staticdelivery.nexusmods.com/mods/7800/images/287/287-1768776198-93781858.png",
       "gallery": [
+        "https://staticdelivery.nexusmods.com/mods/7800/images/287/287-1768776198-93781858.png",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3531720/c50516d173a513f0fd7c567c4360c9552f4eaef6/ss_c50516d173a513f0fd7c567c4360c9552f4eaef6.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3531720/8bbf25f99120eba3cf31dea276f284cecce54496/ss_8bbf25f99120eba3cf31dea276f284cecce54496.1920x1080.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/ss_802cd66236d951fba204fb9980e2c0c9213a264c.1920x1080.jpg",
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nightreign_hd.jpg"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/ss_802cd66236d951fba204fb9980e2c0c9213a264c.1920x1080.jpg"
       ],
       "features": [
         "Nightreign Mod",
