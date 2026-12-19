@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "items": [
     {
       "id": "dinghai_vnm",
@@ -38,6 +38,8 @@
       "translator": ".Nviet",
       "downloads": 0,
       "sizeLabel": "2.5 MB",
+      "steamAppId": 4542740,
+      "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/4542740/1298302784/6fd2267dd5ee7c4189cc74553c7200155fd35200/1796283378/hls_264_master.m3u8?t=1796286120",
       "description": "Lấy cảm hứng từ Sơn Hải Kinh và truyền thuyết Đại Vũ Trị Thủy, Dinghai: The Ocean Pillar đưa bạn nhập vai tàn hồn thần tướng Huyền Long — vị tướng từng phục vụ dưới trướng Viêm Đế bị lưu đày và vẫn lạc. Nhờ cấm chú nhập vào thân xác của Ích trong khoảnh khắc sinh tử, bạn bước vào thế giới hồng hoang đang chìm trong đại hồng thủy để lần theo tung tích của Vũ và đối đầu thần ma cổ xưa.",
       "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Dinghai.Vi.t.Hoa.-.Nviet.rar"
     },
@@ -77,6 +79,8 @@
       "translator": ".Nviet",
       "downloads": 0,
       "sizeLabel": "47.8 MB",
+      "steamAppId": 2538870,
+      "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/2538870/1480946697/f88faa949114a25a14a0ed5522334ba653a4a199/1790084131/hls_264_master.m3u8?t=1790085483",
       "description": "False Hero là tựa game phiêu lưu hành động soulslike tốc độ cao do nhà phát triển độc lập tạo nên, mang đậm tinh thần cổ điển u ám. Trong vai kẻ mang mặt nạ bí ẩn tiến vào Vùng Đất Thần Linh mục nát, bạn phải làm chủ nhịp chiến đấu khốc liệt, đoạt lấy chiêu thức của chính kẻ thù và lựa chọn chiến đấu vì các vị thần hay trở thành sứ đồ của Tử Thần.",
       "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/False.Hero.Vi.t.Hoa.rar"
     },
@@ -116,6 +120,8 @@
       "translator": ".Nviet",
       "downloads": 7,
       "sizeLabel": "13.8 MB",
+      "steamAppId": 1245620,
+      "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/1245620/468149/7d588828f80907ca97efdcb1e6ef72b4ce2b1d0d/1750650511/hls_264_master.m3u8?t=1654109241",
       "description": "Siêu phẩm hành động nhập vai thế giới mở của FromSoftware kết hợp giữa Hidetaka Miyazaki và nhà văn George R. R. Martin. Hóa thân thành Kẻ Phai Mờ (Tarnished) khám phá Lands Between rộng lớn cùng Vùng Đất Bóng Tối trong bản mở rộng Shadow of the Erdtree, chinh phục các Á thần và khôi phục Elden Ring.",
       "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Elden.Ring.Base.Vi.t.Hoa.rar"
     },
@@ -155,6 +161,8 @@
       "translator": ".Nviet",
       "downloads": 4,
       "sizeLabel": "23.3 MB",
+      "steamAppId": 2622380,
+      "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/2622380/1830404979/7a90ccd4d6dcf63cec5c8c6a01fa66416d523b2a/1753457409/hls_264_master.m3u8?t=1753977253",
       "description": "Tựa game hành động sinh tồn co-op độc lập lấy bối cảnh song song trong vũ trụ Elden Ring. Lập đội 3 người (hoặc chinh phục đơn độc) sống sót qua chu kỳ 3 ngày đêm khắc nghiệt tại vùng đất Limveld biến đổi không ngừng, thu thập sức mạnh và đánh bại các Chúa Tể Bóng Đêm.",
       "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Nightreign.Viet.Hoa.Nviet.rar"
     },
@@ -194,6 +202,8 @@
       "translator": ".Nviet",
       "downloads": 12,
       "sizeLabel": "1.5 MB",
+      "steamAppId": 814380,
+      "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/814380/322401/63cf1fdf9c16536f04b08a5b1939909f7a99a340/1750586450/hls_264_master.m3u8?t=1603837979",
       "description": "Tựa game hành động phiêu lưu đạt giải Game of the Year của FromSoftware. Lấy bối cảnh vùng đất Ashina thời Chiến Quốc đầy máu lửa, bạn vào vai Sói (Wolf) — nhẫn giả cụt tay trung thành mang sứ mệnh bảo vệ Thiếu Chủ Long Huyết, chinh phục những màn đọ kiếm đỉnh cao xoay quanh cơ chế Đỡ đòn (Deflect) và Cấu Trúc (Posture).",
       "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/sekiro.vh.zip"
     },
@@ -277,7 +287,7 @@
     {
       "id": "er_reforged_vnm",
       "name": "Elden Ring Reforged",
-      "version": "v2.3.9.1",
+      "version": "v2.3.11.4",
       "tag": "HARDCORE OVERHAUL",
       "category": "elden-ring",
       "poster": "/nx_reforged.jpg",
@@ -303,15 +313,15 @@
         "Menu Độ khó & Hệ thống Fortunes",
         "Mô tả cơ chế Perfect Block & Chiến đấu",
         "Vật phẩm, Phép thuật & Vũ khí ERR",
-        "Cập nhật chuẩn bản v2.3.9.1"
+        "Cập nhật chuẩn bản v2.3.11.4"
       ],
-      "requirements": "Elden Ring + Mod Reforged v2.3.9.1",
-      "updatedAt": "11/2026",
+      "requirements": "Elden Ring + Mod Reforged v2.3.11.4",
+      "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 4,
       "sizeLabel": "9.6 MB",
       "description": "Elden Ring Reforged (ERR) tập trung hoàn thiện chiều sâu gameplay và cân bằng lại toàn bộ hệ thống chiến đấu của trò chơi gốc. Không phá vỡ tinh thần FromSoftware, bản mod mở rộng kỹ thuật đỡ đòn, né tránh, chế tạo và tùy chỉnh độ khó đầy cuốn hút.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Elden.Ring.Reforged.v2.3.9.1.Vi.t.Hoa.rar"
+      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Elden.Ring.Reforged.v2.3.11.4.Vi.t.Hoa.rar"
     },
     {
       "id": "er_tarnished_edition_vnm",
