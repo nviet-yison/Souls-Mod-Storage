@@ -78,7 +78,7 @@
       "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 0,
-      "sizeLabel": "47.8 MB",
+      "sizeLabel": "12.1 MB",
       "steamAppId": 2538870,
       "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/2538870/1480946697/f88faa949114a25a14a0ed5522334ba653a4a199/1790084131/hls_264_master.m3u8?t=1790085483",
       "description": "False Hero là tựa game phiêu lưu hành động soulslike tốc độ cao do nhà phát triển độc lập tạo nên, mang đậm tinh thần cổ điển u ám. Trong vai kẻ mang mặt nạ bí ẩn tiến vào Vùng Đất Thần Linh mục nát, bạn phải làm chủ nhịp chiến đấu khốc liệt, đoạt lấy chiêu thức của chính kẻ thù và lựa chọn chiến đấu vì các vị thần hay trở thành sứ đồ của Tử Thần.",
@@ -157,7 +157,7 @@
         "Giao diện chiến đấu & Bản đồ Limveld"
       ],
       "requirements": "Elden Ring: Nightreign (PC / Steam)",
-      "updatedAt": "09/2026",
+      "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 4,
       "sizeLabel": "23.3 MB",
@@ -206,6 +206,82 @@
       "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/814380/322401/63cf1fdf9c16536f04b08a5b1939909f7a99a340/1750586450/hls_264_master.m3u8?t=1603837979",
       "description": "Tựa game hành động phiêu lưu đạt giải Game of the Year của FromSoftware. Lấy bối cảnh vùng đất Ashina thời Chiến Quốc đầy máu lửa, bạn vào vai Sói (Wolf) — nhẫn giả cụt tay trung thành mang sứ mệnh bảo vệ Thiếu Chủ Long Huyết, chinh phục những màn đọ kiếm đỉnh cao xoay quanh cơ chế Đỡ đòn (Deflect) và Cấu Trúc (Posture).",
       "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/sekiro.vh.zip"
+    },
+    {
+      "id": "nr_daybreak_vnm",
+      "name": "Nightreign: Daybreak",
+      "version": "v2.1.9",
+      "tag": "MAP & BOSS OVERHAUL",
+      "category": "elden-ring",
+      "poster": "https://staticdelivery.nexusmods.com/mods/7800/images/578/578-1797668797-1938053661.png",
+      "gallery": [
+        "https://staticdelivery.nexusmods.com/mods/7800/images/578/578-1797668797-1938053661.png",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/ss_0b9594934db8a1457c915e200f9d0d9b447a3df4.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3531720/c50516d173a513f0fd7c567c4360c9552f4eaef6/ss_c50516d173a513f0fd7c567c4360c9552f4eaef6.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/ss_802cd66236d951fba204fb9980e2c0c9213a264c.1920x1080.jpg"
+      ],
+      "features": [
+        "89 Field Boss",
+        "24 Biến Thể Thành",
+        "100+ Vũ Khí Mới",
+        "Nightreign Mod"
+      ],
+      "highlights": [
+        "Mở rộng quy mô khổng lồ cho Elden Ring: Nightreign (tiền thân More Map Variations), nâng từ 22 lên tới 89 trùm dã ngoại cùng hàng chục Trùm Đêm hoàn toàn mới.",
+        "Tăng từ 3 lên 24 biến thể pháo đài cùng nhiều đền thờ, tàn tích và địa điểm khám phá mới trên khắp Limveld và Great Hollows.",
+        "Bổ sung hơn 100 vũ khí mới, hệ thống di vật mở rộng và chuỗi nhiệm vụ Remembrance riêng biệt."
+      ],
+      "translationScope": [
+        "100+ Vũ khí, Di vật & Vật phẩm mới",
+        "Tên & Mô tả các Trùm và Biến thể bản đồ",
+        "Nhiệm vụ Remembrance & Hội thoại mới",
+        "Chuẩn hóa đồng bộ cùng bản dịch Nightreign"
+      ],
+      "requirements": "Elden Ring: Nightreign + Mod Daybreak v2.1.9",
+      "updatedAt": "12/2026",
+      "translator": ".Nviet",
+      "downloads": 0,
+      "sizeLabel": "13.2 MB",
+      "description": "Daybreak (tiền thân More Map Variations) là bản đại tu nội dung và bản đồ quy mô lớn dành cho Elden Ring: Nightreign. Mod mở rộng mạnh mẽ số lượng trùm, biến thể thành trì, điểm khám phá POI, vũ khí và hệ thống di vật giúp mỗi chuyến chinh phục Limveld luôn đầy bất ngờ.",
+      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Nightreign.Daybreak.2.1.9.Vi.t.Hoa.rar"
+    },
+    {
+      "id": "er_reborn_vnm",
+      "name": "Elden Ring: Reborn",
+      "version": "v0.9.9.8",
+      "tag": "VANILLA+ OVERHAUL",
+      "category": "elden-ring",
+      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/reborn.jpg",
+      "gallery": [
+        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/reborn.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_b51d116ccb4b033423d30f0c08c844767b3c013d.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_b1b91299d7e4b94201ac840aa64de54d9f5cb7f3.1920x1080.jpg"
+      ],
+      "features": [
+        "Vanilla+ Overhaul",
+        "Nội Tại Hạ Boss",
+        "Hệ Thống Token",
+        "Cân Bằng Lại AI"
+      ],
+      "highlights": [
+        "Bản đại tu toàn diện được phát triển suốt 4 năm, giữ trọn linh hồn gốc của Elden Ring nhưng nâng tầm chiều sâu khám phá, tiến trình và chiến đấu.",
+        "Cơ chế nội tại vĩnh viễn nhận được sau mỗi lần hạ gục trùm cùng hệ thống đổi Token linh hoạt để sở hữu trang bị và phép thuật.",
+        "Làm mới lớp nhân vật khởi đầu chuẩn lore, nâng cấp lối chơi cung tên, phép thuật và độ sắc bén của AI trùm."
+      ],
+      "translationScope": [
+        "Hệ thống Nội tại Boss & Đổi Token",
+        "Class khởi đầu, Vũ khí & Phép thuật mới",
+        "Cân bằng chỉ số & Tiện ích QoL v0.9.9.8",
+        "Đồng bộ trọn vẹn cùng bản dịch gốc + DLC"
+      ],
+      "requirements": "Elden Ring + Mod Elden Ring Reborn v0.9.9.8",
+      "updatedAt": "12/2026",
+      "translator": ".Nviet",
+      "downloads": 0,
+      "sizeLabel": "9.3 MB",
+      "description": "Elden Ring: Reborn là dự án đại tu theo hướng Vanilla+ công phu kéo dài 4 năm, mang đến trải nghiệm Elden Ring giàu chiều sâu và thử thách hơn mà không phá vỡ không khí gốc của FromSoftware. Từ hệ thống nội tại hạ boss, trao đổi Token đến cân bằng chiến đấu đều được trau chuốt tỉ mỉ.",
+      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Elden.Ring.Reborn.v0.9.9.8.Vi.t.Hoa.rar"
     },
     {
       "id": "er_convergence_vnm",
@@ -364,7 +440,7 @@
     {
       "id": "er_graceborne_vnm",
       "name": "Elden Ring: Graceborne",
-      "version": "Mới nhất",
+      "version": "v0.2.7.5",
       "tag": "BLOODBORNE PORT",
       "category": "elden-ring",
       "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_graceborne.jpg",
@@ -390,13 +466,13 @@
         "Hệ thống cơ chế hồi máu Rally",
         "Giao diện & Thuật ngữ phong cách Bloodborne"
       ],
-      "requirements": "Elden Ring + Mod Graceborne",
-      "updatedAt": "10/2026",
+      "requirements": "Elden Ring + Mod Graceborne v0.2.7.5",
+      "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 2,
       "sizeLabel": "23.1 MB",
       "description": "Graceborne là dự án chuyển đổi toàn diện đưa trải nghiệm Bloodborne vào trong Elden Ring. Loại bỏ lối đánh thủ khiên truyền thống, bạn sẽ hóa thân thành Thợ Săn với vũ khí biến hình, súng phản đòn và nhịp giao tranh dồn dập giữa màn đêm vĩnh hằng.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Elden.Ring.Graceborne.Vi.t.Hoa.rar"
+      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Elden.Ring.Graceborne.v0.2.7.5.Vi.t.Hoa.rar"
     },
     {
       "id": "er_sword_heart_shura_vnm",
@@ -503,7 +579,7 @@
         "Gói cài đặt chính thức đã sẵn sàng"
       ],
       "requirements": "Elden Ring: Nightreign + Mod Nightreign Vins",
-      "updatedAt": "08/2026",
+      "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 0,
       "sizeLabel": "23.1 MB",
