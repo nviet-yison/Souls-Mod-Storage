@@ -1,7 +1,140 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "items": [
+    {
+      "id": "dsr_vanilla_vnm",
+      "name": "Dark Souls: Remastered",
+      "version": "Remastered + DLC",
+      "tag": "ACTION RPG",
+      "category": "other",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/capsule_616x353.jpg",
+      "gallery": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_3a71463e4ccaf28c5c27f6cf8d32a3a125f45404.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_92b2ba470cbfdb8839b649b3f478e5531dd81a17.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_626cc310dc9ac7fb146011582c864a35e5f3e381.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_f60f54e58b13d0744853672ccd35810397e3fa26.1920x1080.jpg"
+      ],
+      "features": [
+        "Remastered",
+        "DLC Artorias",
+        "Dark Fantasy",
+        "FromSoftware"
+      ],
+      "highlights": [
+        "Trải nghiệm lại huyền thoại đặt nền móng cho thể loại Soulslike với đồ họa nâng cấp 60 FPS cùng trọn vẹn bản mở rộng Artorias of the Abyss.",
+        "Chuyển ngữ trọn vẹn chiều sâu cốt truyện vùng đất Lordran, từ lời thoại NPC đến từng mảnh lore ẩn trong vật phẩm, phép thuật và linh hồn trùm.",
+        "Cài đặt trực tiếp vào thư mục game kèm bộ font Việt hóa sắc nét, tự động sao lưu tệp gốc an toàn để gỡ về nguyên bản bất cứ lúc nào."
+      ],
+      "translationScope": [
+        "100% Hội thoại & Cốt truyện + DLC Artorias",
+        "Mô tả vũ khí, Nhẫn, Giáp & Linh hồn trùm",
+        "Hệ thống Phép thuật, Hỏa Thuật & Thần Thuật",
+        "Menu, Giao diện & Bộ font tiếng Việt đầy đủ"
+      ],
+      "requirements": "Dark Souls: Remastered (PC / Steam)",
+      "updatedAt": "12/2026",
+      "translator": ".Nviet",
+      "downloads": 0,
+      "sizeLabel": "65.1 MB",
+      "expectedFiles": [
+        "DarkSoulsRemastered.exe"
+      ],
+      "steamAppId": 570940,
+      "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/570940/630464638/1e50fce9cb5c144f01d5ca9ba26f67edd159ee69/1764973946/hls_264_master.m3u8",
+      "description": "Tác phẩm kinh điển khai sinh kỷ nguyên Soulslike của FromSoftware, nay trở lại với phiên bản Remastered mượt mà kèm trọn bộ DLC Artorias of the Abyss. Trong vai Kẻ Bất Tử Được Chọn (Chosen Undead), bạn bước vào vùng đất Lordran tàn úa để rung hai chiếc Chuông Thức Tỉnh và đối mặt định mệnh của Ngọn Lửa Đầu Tiên.",
+      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Dark.Souls.Remastered.Vi.t.Hoa.rar",
+      "updateNote": "Phát hành gói Việt hóa Dark Souls: Remastered kèm trọn bộ font và DLC Artorias of the Abyss."
+    },
+    {
+      "id": "ds2_sotfs_vnm",
+      "name": "Dark Souls II: Scholar of the First Sin",
+      "version": "SOTFS + 3 DLC",
+      "tag": "ACTION RPG",
+      "category": "other",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335300/capsule_616x353.jpg",
+      "gallery": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335300/ss_589f08dc4d8580785923c89749101a15014bcdf9.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335300/ss_724c043f3005c09c71e683e4d4b633711d7ccd49.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335300/ss_a6af51265aac7894c2f233f67089715899d9fe7c.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335300/ss_b9e5f5afb7358b242d4a669cf6f622de55edf1a0.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335300/ss_fe75766ecb5828879ce1ee74b0ff345343ec33b2.1920x1080.jpg"
+      ],
+      "features": [
+        "Scholar of the First Sin",
+        "Trọn Bộ 3 DLC",
+        "Dark Fantasy",
+        "FromSoftware"
+      ],
+      "highlights": [
+        "Phiên bản hoàn thiện nhất của Dark Souls II tích hợp đầy đủ 3 bản mở rộng The Lost Crowns cùng đồ họa và bố trí kẻ địch làm lại.",
+        "Đóng gói sẵn Mod Engine gọn nhẹ kèm font tiếng Việt và bảng tên khu vực (Map Name) Việt hóa trực quan, không làm hỏng tệp gốc.",
+        "Chuyển ngữ trau chuốt câu chuyện về lời nguyền Bất Tử tại vương quốc Drangleic, từ hội thoại Majula tới bộ ba vương miện cổ đại."
+      ],
+      "translationScope": [
+        "Toàn bộ Cốt truyện, Hội thoại & 3 DLC Vương Miện",
+        "Hệ thống Vũ khí, Phép thuật, Hắc Thuật & Nhẫn",
+        "Tên khu vực (Map Name) & Giao diện chiến đấu",
+        "Đóng gói chuẩn Mod Engine kèm Font tiếng Việt"
+      ],
+      "requirements": "Dark Souls II: Scholar of the First Sin (chọn thư mục Game)",
+      "updatedAt": "12/2026",
+      "translator": ".Nviet",
+      "downloads": 0,
+      "sizeLabel": "1.3 MB",
+      "expectedFiles": [
+        "DarkSoulsII.exe"
+      ],
+      "steamAppId": 335300,
+      "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/335300/33751/7a8e1d6308ff52d37af1e4bcc3d6747de2bd9cc8/1750510549/hls_264_master.m3u8",
+      "description": "Phiên bản hoàn chỉnh nhất của Dark Souls II, bao gồm trò chơi gốc đã đại tu toàn diện cùng trọn bộ 3 bản mở rộng The Lost Crowns. Hóa thân thành Kẻ Mang Lời Nguyền (Bearer of the Curse) đặt chân đến vương quốc Drangleic đổ nát để tìm kiếm cách phá giải dấu ấn Bất Tử.",
+      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Dark.Souls.2.Vi.t.Hoa.rar",
+      "updateNote": "Phát hành gói Việt hóa Dark Souls II: Scholar of the First Sin (đóng gói sẵn Mod Engine & font)."
+    },
+    {
+      "id": "ds3_vanilla_vnm",
+      "name": "Dark Souls III (Base + 2 DLC)",
+      "version": "Base + 2 DLC",
+      "tag": "ACTION RPG",
+      "category": "other",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/capsule_616x353.jpg",
+      "gallery": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_1318a04ef11d87f38aebe6d47a96124f8f888ca8.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_27397db724cfd5648655c1056ff5d184147a4c50.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_da36c88ae35d4f20c9d221a79592b31c080521d2.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_12c4d9a3c04d6d340ffea9335441eb2ad84e0028.1920x1080.jpg"
+      ],
+      "features": [
+        "Base Game",
+        "Ashes of Ariandel",
+        "The Ringed City",
+        "FromSoftware"
+      ],
+      "highlights": [
+        "Hỗ trợ đầy đủ bản gốc Dark Souls III cùng cả hai bản mở rộng đỉnh cao Ashes of Ariandel và The Ringed City.",
+        "Đóng gói sẵn Mod Engine an toàn (tự tắt kết nối online & tách file save riêng) cùng bộ font chữ Việt sắc nét không lỗi dấu.",
+        "Văn phong Dark Fantasy sâu lắng, giữ trọn khí chất bi tráng của hồi kết bộ ba huyền thoại tại vương quốc Lothric."
+      ],
+      "translationScope": [
+        "100% Hội thoại & Cốt truyện gốc + 2 DLC",
+        "Toàn bộ Vũ khí, Chiến Kỹ (Weapon Arts) & Nhẫn",
+        "Lore vật phẩm, Phép thuật & Linh hồn Chúa Tể",
+        "Đóng gói sẵn Mod Engine & Font tiếng Việt"
+      ],
+      "requirements": "Dark Souls III + 2 DLC (chọn thư mục Game)",
+      "updatedAt": "12/2026",
+      "translator": ".Nviet",
+      "downloads": 0,
+      "sizeLabel": "24.3 MB",
+      "expectedFiles": [
+        "DarkSoulsIII.exe"
+      ],
+      "steamAppId": 374320,
+      "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/374320/48797/e6075d14ad252fe2660a62e7c8b7eaf0afa64096/1750520094/hls_264_master.m3u8",
+      "description": "Hồi kết tráng lệ của bộ ba huyền thoại Dark Souls từ đạo diễn Hidetaka Miyazaki. Trong vai Kẻ Tro Tàn (Ashen One), bạn thức tỉnh giữa thời đại lửa tàn để truy tìm các Chúa Tể Tro Tàn trên khắp vương quốc Lothric, dẫn tới trận chiến định mệnh tại Thành Phố Vòng Nhẫn.",
+      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Dark.Souls.3.Vi.t.Hoa.rar",
+      "updateNote": "Phát hành gói Việt hóa Dark Souls III kèm trọn bộ 2 DLC Ashes of Ariandel & The Ringed City."
+    },
     {
       "id": "dinghai_vnm",
       "name": "Dinghai: The Ocean Pillar",
