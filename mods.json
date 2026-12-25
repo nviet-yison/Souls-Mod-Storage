@@ -1,7 +1,46 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "items": [
+    {
+      "id": "er_convergence_merge_vnm",
+      "name": "The Convergence Merge",
+      "version": "v7.3.9",
+      "tag": "MEGA MERGE PACK",
+      "category": "elden-ring",
+      "poster": "https://staticdelivery.nexusmods.com/mods/4333/images/10388/10388-1791440701-348233845.png",
+      "gallery": [
+        "https://staticdelivery.nexusmods.com/mods/4333/images/10388/10388-1791440701-348233845.png",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_c97bcad291f4f45d4be4594f34bd78921d961099.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_b51d116ccb4b033423d30f0c08c844767b3c013d.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_dcdac9e4b26ac0ee5248bfd2967d764fd00cdb42.1920x1080.jpg"
+      ],
+      "features": [
+        "v7.3.9",
+        "Clever & McKenyu",
+        "Gamma's Magic",
+        "Deflect & Co-op"
+      ],
+      "highlights": [
+        "Siêu gói hợp nhất (Convergence X Clever's X McKenyu X Gamma) do canalpa xây dựng trên nền The Convergence 3.0.4.2 / 3.0.4.1.",
+        "Quy tụ trọn bộ vũ khí & moveset từ Clever's Moveset 26.2, McKenyu's Moveset 1.4.1, 37 phép mới từ Gamma's Magic Rescribed 1.02 cùng Rusty's Incantations và Red Nocturne 1.3.",
+        "Tích hợp sẵn Deflect Me Not, Seamless Co-op 2.0.3, Wayward Tarnished, Map for Goblins 2.1.7 và menu tùy chỉnh Canalpa Menu (F10)."
+      ],
+      "translationScope": [
+        "Toàn bộ nội dung The Convergence 3.0.4 + DLC",
+        "Kho vũ khí, giáp & moveset Clever + McKenyu",
+        "Phép thuật Gamma's Magic, Rusty & Red Nocturne",
+        "Các mục cửa hàng Kale & Giao diện tiếng Việt chuẩn"
+      ],
+      "requirements": "Elden Ring (1.17.2) + The Convergence Merge v7.3.9 (3.0.4.1 / 3.0.4.2)",
+      "updatedAt": "12/2026",
+      "translator": ".Nviet",
+      "downloads": 0,
+      "sizeLabel": "15.0 MB",
+      "description": "The Convergence Merge (Convergence X Clevers X Mckenyu x Gamma) là siêu gói hợp nhất khổng lồ cho Elden Ring, kết hợp trọn vẹn đại tu The Convergence 3.0.4 với các bộ moveset đỉnh cao của Clever và McKenyu, hệ thống phép thuật Gamma's Magic Rescribed, Rusty's Incantations, Red Nocturne cùng Deflect Me Not và Seamless Co-op.",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Elden.Ring.The.Convergence.Merge.v7.3.9.Vi.t.Hoa.rar",
+      "updateNote": "Phát hành bản Việt hóa The Convergence Merge v7.3.9 (Convergence 3.0.4 + Clever + McKenyu + Gamma + Rusty + Red Nocturne)."
+    },
     {
       "id": "ds3_convergence_vnm",
       "name": "Dark Souls III: The Convergence",
