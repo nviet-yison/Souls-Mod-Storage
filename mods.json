@@ -1,7 +1,163 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-25",
   "items": [
+    {
+      "id": "ds3_convergence_vnm",
+      "name": "Dark Souls III: The Convergence",
+      "version": "v2.2.1",
+      "tag": "MAJOR OVERHAUL",
+      "category": "dark-souls",
+      "poster": "https://staticdelivery.nexusmods.com/mods/1392/images/672/672-1626196241-497022910.png",
+      "gallery": [
+        "https://staticdelivery.nexusmods.com/mods/1392/images/672/672-1626196241-497022910.png",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_1318a04ef11d87f38aebe6d47a96124f8f888ca8.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_27397db724cfd5648655c1056ff5d184147a4c50.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_da36c88ae35d4f20c9d221a79592b31c080521d2.1920x1080.jpg"
+      ],
+      "features": [
+        "Đại Tu Bản Đồ",
+        "Hệ Thống Phép Mới",
+        "Trùm & Vũ Khí Mới",
+        "Dark Souls III Mod"
+      ],
+      "highlights": [
+        "Bản đại tu quy mô khổng lồ cho Dark Souls III, thiết kế lại toàn bộ bản đồ, ánh sáng, cảnh quan cùng hàng loạt khu vực và trùm hoàn toàn mới.",
+        "Bổ sung hàng trăm phép thuật thuộc các trường phái mới (Druid, Necromancy, Cryomancy, Aeromancy...) cùng hàng chục vũ khí và lớp nhân vật riêng biệt.",
+        "Hệ thống Giáo Ước (Covenants) được tái cấu trúc sâu sắc, tạo nên vô số hướng xây dựng nhân vật mới mẻ ngay từ đầu game."
+      ],
+      "translationScope": [
+        "Toàn bộ Phép thuật, Trường phái & Giáo Ước mới",
+        "Vũ khí, Giáp, Nhẫn & Lore vật phẩm Convergence",
+        "Hội thoại, Menu & Tên các Trùm mới",
+        "Kèm trọn bộ Font tiếng Việt hiển thị chuẩn"
+      ],
+      "requirements": "Dark Souls III + Mod The Convergence v2.2.1 (chọn thư mục mod của Convergence)",
+      "updatedAt": "12/2026",
+      "translator": ".Nviet",
+      "downloads": 0,
+      "sizeLabel": "12.2 MB",
+      "description": "The Convergence là bản đại tu toàn diện bậc nhất của Dark Souls III do đội ngũ TigerG92, CouchJockey và AronTheBaron phát triển. Bản mod lột xác hoàn toàn Lothric với hệ thống bản đồ thiết kế lại, hàng trăm phép thuật trường phái mới, vũ khí độc quyền cùng loạt trận đấu trùm đầy sáng tạo.",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Dark.Souls.3.The.Convergence.Vi.t.Hoa.rar",
+      "updateNote": "Phát hành bản Việt hóa Dark Souls III: The Convergence v2.2.1 kèm bộ font tiếng Việt chuẩn."
+    },
+    {
+      "id": "ds3_cinders_vnm",
+      "name": "Dark Souls III: Cinders",
+      "version": "v2.15",
+      "tag": "TOTAL OVERHAUL",
+      "category": "dark-souls",
+      "poster": "https://staticdelivery.nexusmods.com/mods/1392/images/310/310-1546528102-726872281.png",
+      "gallery": [
+        "https://staticdelivery.nexusmods.com/mods/1392/images/310/310-1546528102-726872281.png",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_27397db724cfd5648655c1056ff5d184147a4c50.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_12c4d9a3c04d6d340ffea9335441eb2ad84e0028.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_1318a04ef11d87f38aebe6d47a96124f8f888ca8.1920x1080.jpg"
+      ],
+      "features": [
+        "Cinders v2.15",
+        "Tự Hồi FP & Poise",
+        "Lộ Trình Mở Rộng",
+        "Dark Souls III Mod"
+      ],
+      "highlights": [
+        "Bản đại tu kinh điển hàng đầu của Dark Souls III, mở rộng lộ trình phi tuyến tính, thêm hàng loạt vũ khí, bộ giáp và nội dung bị cắt từ các bản Souls trước.",
+        "Tái thiết kế lối chơi phép thuật mượt mà với cơ chế tự hồi FP, Poise bị động kiểu Dark Souls 1 cùng hệ thống Lời Nguyền (Curse) và Ấn Ký (Mark) tùy chỉnh độ khó.",
+        "Bổ sung chế độ đấu liên hoàn trùm (Gauntlet), các tùy chọn mở rộng tại Lửa Trại và nhiều trận đấu trùm mới đầy thử thách."
+      ],
+      "translationScope": [
+        "Toàn bộ Vũ khí, Bộ giáp & Nhẫn Cinders v2.15",
+        "Hệ thống Lửa Trại, Lời Nguyền & Giáo Ước mới",
+        "Phép thuật, Chiến Kỹ & Mô tả cơ chế lối chơi",
+        "Kèm trọn bộ Font tiếng Việt hiển thị chuẩn"
+      ],
+      "requirements": "Dark Souls III + Mod Cinders v2.15 (chọn thư mục Cinders chứa msg/font)",
+      "updatedAt": "12/2026",
+      "translator": ".Nviet",
+      "downloads": 0,
+      "sizeLabel": "12.9 MB",
+      "description": "Cinders là bản mod đại tu huyền thoại giúp làm mới hoàn toàn trải nghiệm Dark Souls III. Từ cơ chế chiến đấu, phép thuật tự hồi FP, lộ trình khám phá mở rộng đến kho vũ khí, giáp trụ đồ sộ và chế độ thách đấu trùm đều được tinh chỉnh sâu sắc.",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Dark.souls.3.Cinders.2.15.Vi.t.Hoa.rar",
+      "updateNote": "Phát hành bản Việt hóa Dark Souls III: Cinders v2.15 kèm đầy đủ font và mô tả hệ thống mới."
+    },
+    {
+      "id": "ds3_echoes_of_boletaria_vnm",
+      "name": "Dark Souls III: Echoes of Boletaria",
+      "version": "v1.5.1",
+      "tag": "DEMON'S SOULS OVERHAUL",
+      "category": "dark-souls",
+      "poster": "https://staticdelivery.nexusmods.com/mods/1392/images/2227/2227-1792784626-871754502.png",
+      "gallery": [
+        "https://staticdelivery.nexusmods.com/mods/1392/images/2227/2227-1792784626-871754502.png",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_da36c88ae35d4f20c9d221a79592b31c080521d2.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_12c4d9a3c04d6d340ffea9335441eb2ad84e0028.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_1318a04ef11d87f38aebe6d47a96124f8f888ca8.1920x1080.jpg"
+      ],
+      "features": [
+        "Phong Cách Demon's Souls",
+        "Hệ Thống Archstone",
+        "Cơ Chế Hồi Máu Mới",
+        "Dark Souls III Mod"
+      ],
+      "highlights": [
+        "Tái hiện Dark Souls III qua lăng kính Demon's Souls với nhịp độ chiến đấu, bầu không khí u ám và cấu trúc tiến trình theo phong cách Archstone.",
+        "Làm mới hệ thống hồi máu, quản lý tài nguyên, phân bổ chiến lợi phẩm và các lớp nhân vật khởi đầu mang đậm dấu ấn Boletaria.",
+        "Mở rộng đa dạng kẻ địch, tái cân bằng trang bị cùng phần thưởng và danh tính trùm được thiết kế lại công phu."
+      ],
+      "translationScope": [
+        "Lớp nhân vật, Trang bị & Vật phẩm Boletaria",
+        "Hệ thống Hồi máu, Chiến lợi phẩm & Cơ chế mới",
+        "Menu, Biểu tượng giao diện & Hội thoại v1.5.1",
+        "Kèm trọn bộ Font tiếng Việt hiển thị chuẩn"
+      ],
+      "requirements": "Dark Souls III + Mod Echoes of Boletaria v1.5.1 (chọn thư mục mod)",
+      "updatedAt": "12/2026",
+      "translator": ".Nviet",
+      "downloads": 0,
+      "sizeLabel": "13.3 MB",
+      "description": "Echoes of Boletaria là bản đại tu gameplay và thế giới cho Dark Souls III lấy cảm hứng trực tiếp từ Demon's Souls. Mod định hình lại nhịp giao tranh, hệ thống hồi máu, cách phân bổ trang bị, bố trí kẻ địch và các trận đấu trùm mang đậm chất cổ điển của Boletaria.",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Dark.Souls.3.Echoes.Of.Boletaria.1.5.1.Vi.t.Hoa.rar",
+      "updateNote": "Phát hành bản Việt hóa Dark Souls III: Echoes of Boletaria v1.5.1 (phong cách Demon's Souls)."
+    },
+    {
+      "id": "ds3_bloodsouls_vnm",
+      "name": "Dark Souls III: BloodSouls (Judgement of Ash)",
+      "version": "Mới nhất",
+      "tag": "EXTREME OVERHAUL",
+      "category": "dark-souls",
+      "poster": "https://cdn.gracza.pl/galeria/html/pliki/1493802265.jpg",
+      "gallery": [
+        "https://cdn.gracza.pl/galeria/html/pliki/1493802265.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_12c4d9a3c04d6d340ffea9335441eb2ad84e0028.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_27397db724cfd5648655c1056ff5d184147a4c50.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_da36c88ae35d4f20c9d221a79592b31c080521d2.1920x1080.jpg"
+      ],
+      "features": [
+        "150+ Vũ Khí Mới",
+        "Phép Chiêu Hồn",
+        "Trùm & Khu Vực Mới",
+        "Dark Souls III Mod"
+      ],
+      "highlights": [
+        "Bản đại tu hạng nặng BloodSouls: Judgement of Ash, quy tụ hơn 150 vũ khí cùng bộ chiêu thức lấy cảm hứng từ Bloodborne, Sekiro và các phần Souls kinh điển.",
+        "Bổ sung trường phái phép thuật Chiêu Hồn (Necromancy) hoàn toàn mới cho phép triệu hồi kẻ địch bất tử cùng hàng chục phép thuật và bộ giáp độc đáo.",
+        "Mở rộng nhiều khu vực bản đồ, làm tối bầu không khí Lothric và bổ sung loạt trùm siêu khó dành riêng cho người chơi kỳ cựu."
+      ],
+      "translationScope": [
+        "150+ Vũ khí, Bộ giáp & Chiêu thức mới",
+        "Trường phái Phép Chiêu Hồn & Vật phẩm mới",
+        "Menu, Giao diện & Thông tin các Trùm mở rộng",
+        "Kèm trọn bộ Font tiếng Việt hiển thị chuẩn"
+      ],
+      "requirements": "Dark Souls III + Mod BloodSouls: Judgement of Ash (chọn thư mục mod)",
+      "updatedAt": "12/2026",
+      "translator": ".Nviet",
+      "downloads": 0,
+      "sizeLabel": "12.1 MB",
+      "description": "BloodSouls: Judgement of Ash là dự án đại tu cực lớn cho Dark Souls III kết hợp tinh hoa từ Bloodborne, Sekiro và toàn bộ series Souls. Mod bổ sung hơn 150 vũ khí với đòn đánh mới, phép Chiêu Hồn triệu hồi, mở rộng khu vực bản đồ và hàng loạt trận đấu trùm thử thách cao độ.",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Dark.Souls.3.BloodSouls.Vi.t.Hoa.rar",
+      "updateNote": "Phát hành bản Việt hóa Dark Souls III: BloodSouls (Judgement of Ash) kèm trọn bộ font tiếng Việt."
+    },
     {
       "id": "dsr_vanilla_vnm",
       "name": "Dark Souls: Remastered",
@@ -43,7 +199,7 @@
       "steamAppId": 570940,
       "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/570940/630464638/1e50fce9cb5c144f01d5ca9ba26f67edd159ee69/1764973946/hls_264_master.m3u8",
       "description": "Tác phẩm kinh điển khai sinh kỷ nguyên Soulslike của FromSoftware, nay trở lại với phiên bản Remastered mượt mà kèm trọn bộ DLC Artorias of the Abyss. Trong vai Kẻ Bất Tử Được Chọn (Chosen Undead), bạn bước vào vùng đất Lordran tàn úa để rung hai chiếc Chuông Thức Tỉnh và đối mặt định mệnh của Ngọn Lửa Đầu Tiên.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Dark.Souls.Remastered.Vi.t.Hoa.rar",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Dark.Souls.Remastered.Vi.t.Hoa.rar",
       "updateNote": "Phát hành gói Việt hóa Dark Souls: Remastered kèm trọn bộ font và DLC Artorias of the Abyss."
     },
     {
@@ -88,7 +244,7 @@
       "steamAppId": 335300,
       "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/335300/33751/7a8e1d6308ff52d37af1e4bcc3d6747de2bd9cc8/1750510549/hls_264_master.m3u8",
       "description": "Phiên bản hoàn chỉnh nhất của Dark Souls II, bao gồm trò chơi gốc đã đại tu toàn diện cùng trọn bộ 3 bản mở rộng The Lost Crowns. Hóa thân thành Kẻ Mang Lời Nguyền (Bearer of the Curse) đặt chân đến vương quốc Drangleic đổ nát để tìm kiếm cách phá giải dấu ấn Bất Tử.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Dark.Souls.2.Vi.t.Hoa.rar",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Dark.Souls.2.Vi.t.Hoa.rar",
       "updateNote": "Phát hành gói Việt hóa Dark Souls II: Scholar of the First Sin (đóng gói sẵn Mod Engine & font)."
     },
     {
@@ -132,7 +288,7 @@
       "steamAppId": 374320,
       "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/374320/48797/e6075d14ad252fe2660a62e7c8b7eaf0afa64096/1750520094/hls_264_master.m3u8",
       "description": "Hồi kết tráng lệ của bộ ba huyền thoại Dark Souls từ đạo diễn Hidetaka Miyazaki. Trong vai Kẻ Tro Tàn (Ashen One), bạn thức tỉnh giữa thời đại lửa tàn để truy tìm các Chúa Tể Tro Tàn trên khắp vương quốc Lothric, dẫn tới trận chiến định mệnh tại Thành Phố Vòng Nhẫn.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Dark.Souls.3.Vi.t.Hoa.rar",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Dark.Souls.3.Vi.t.Hoa.rar",
       "updateNote": "Phát hành gói Việt hóa Dark Souls III kèm trọn bộ 2 DLC Ashes of Ariandel & The Ringed City."
     },
     {
@@ -141,9 +297,9 @@
       "version": "v1.0",
       "tag": "ACTION ROGUELIKE",
       "category": "other",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/dinghai.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/dinghai.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/dinghai_hd.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/dinghai_hd.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/fb5b9015c1e6535e74ada686a43cc6b6b18486ce/ss_fb5b9015c1e6535e74ada686a43cc6b6b18486ce.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/515ec34724d555f112a52a3c9b7f67e21726efca/ss_515ec34724d555f112a52a3c9b7f67e21726efca.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/7566a73ca5826d75290c28c5446e4506cf15265a/ss_7566a73ca5826d75290c28c5446e4506cf15265a.1920x1080.jpg",
@@ -174,7 +330,7 @@
       "steamAppId": 4542740,
       "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/4542740/1298302784/6fd2267dd5ee7c4189cc74553c7200155fd35200/1796283378/hls_264_master.m3u8?t=1796286120",
       "description": "Lấy cảm hứng từ Sơn Hải Kinh và truyền thuyết Đại Vũ Trị Thủy, Dinghai: The Ocean Pillar đưa bạn nhập vai tàn hồn thần tướng Huyền Long — vị tướng từng phục vụ dưới trướng Viêm Đế bị lưu đày và vẫn lạc. Nhờ cấm chú nhập vào thân xác của Ích trong khoảnh khắc sinh tử, bạn bước vào thế giới hồng hoang đang chìm trong đại hồng thủy để lần theo tung tích của Vũ và đối đầu thần ma cổ xưa.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Dinghai.Vi.t.Hoa.-.Nviet.rar"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Dinghai.Vi.t.Hoa.-.Nviet.rar"
     },
     {
       "id": "false_hero_vnm",
@@ -182,9 +338,9 @@
       "version": "v1.0",
       "tag": "INDIE SOULSLIKE",
       "category": "other",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/false-hero.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/false-hero.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/false_hero_hd.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/false_hero_hd.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2538870/fb10ff8a26f5bb5df87d7c43e181b3650ccbbed2/ss_fb10ff8a26f5bb5df87d7c43e181b3650ccbbed2.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2538870/4b2ba84a0d9916c4b0e8e2ffc8bde2fa480c2c49/ss_4b2ba84a0d9916c4b0e8e2ffc8bde2fa480c2c49.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2538870/8bdd8a0cf48088fcc6ad10f44694c12d767deda8/ss_8bdd8a0cf48088fcc6ad10f44694c12d767deda8.1920x1080.jpg",
@@ -215,7 +371,7 @@
       "steamAppId": 2538870,
       "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/2538870/1480946697/f88faa949114a25a14a0ed5522334ba653a4a199/1790084131/hls_264_master.m3u8?t=1790085483",
       "description": "False Hero là tựa game phiêu lưu hành động soulslike tốc độ cao do nhà phát triển độc lập tạo nên, mang đậm tinh thần cổ điển u ám. Trong vai kẻ mang mặt nạ bí ẩn tiến vào Vùng Đất Thần Linh mục nát, bạn phải làm chủ nhịp chiến đấu khốc liệt, đoạt lấy chiêu thức của chính kẻ thù và lựa chọn chiến đấu vì các vị thần hay trở thành sứ đồ của Tử Thần.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/False.Hero.Vi.t.Hoa.rar",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/False.Hero.Vi.t.Hoa.rar",
       "updateNote": "Tối ưu lại gói Việt hóa gọn nhẹ hơn (12.1 MB), giữ nguyên đầy đủ cốt truyện và chiêu thức."
     },
     {
@@ -224,7 +380,7 @@
       "version": "v1.17.3 + DLC",
       "tag": "ACTION RPG",
       "category": "other",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/elden-ring-sote.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/elden-ring-sote.jpg",
       "gallery": [
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_c97bcad291f4f45d4be4594f34bd78921d961099.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_9769407281276d7fd76d6221fe83c05defb0b998.1920x1080.jpg",
@@ -257,7 +413,7 @@
       "steamAppId": 1245620,
       "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/1245620/468149/7d588828f80907ca97efdcb1e6ef72b4ce2b1d0d/1750650511/hls_264_master.m3u8?t=1654109241",
       "description": "Siêu phẩm hành động nhập vai thế giới mở của FromSoftware kết hợp giữa Hidetaka Miyazaki và nhà văn George R. R. Martin. Hóa thân thành Kẻ Phai Mờ (Tarnished) khám phá Lands Between rộng lớn cùng Vùng Đất Bóng Tối trong bản mở rộng Shadow of the Erdtree, chinh phục các Á thần và khôi phục Elden Ring.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Elden.Ring.Base.Vi.t.Hoa.rar"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Elden.Ring.Base.Vi.t.Hoa.rar"
     },
     {
       "id": "er_nightreign_vnm",
@@ -265,9 +421,9 @@
       "version": "Base + DLC",
       "tag": "CO-OP SURVIVAL",
       "category": "other",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nightreign.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nightreign.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nightreign_hd.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nightreign_hd.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/ss_0b9594934db8a1457c915e200f9d0d9b447a3df4.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/ss_1deefb0b7ea597f4227777239910b4990aa0cc77.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3531720/c50516d173a513f0fd7c567c4360c9552f4eaef6/ss_c50516d173a513f0fd7c567c4360c9552f4eaef6.1920x1080.jpg",
@@ -294,11 +450,12 @@
       "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 4,
+      "baseDownloads": 4,
       "sizeLabel": "23.3 MB",
       "steamAppId": 2622380,
       "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/2622380/1830404979/7a90ccd4d6dcf63cec5c8c6a01fa66416d523b2a/1753457409/hls_264_master.m3u8?t=1753977253",
       "description": "Tựa game hành động sinh tồn co-op độc lập lấy bối cảnh song song trong vũ trụ Elden Ring. Lập đội 3 người (hoặc chinh phục đơn độc) sống sót qua chu kỳ 3 ngày đêm khắc nghiệt tại vùng đất Limveld biến đổi không ngừng, thu thập sức mạnh và đánh bại các Chúa Tể Bóng Đêm.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Nightreign.Viet.Hoa.Nviet.rar",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Nightreign.Viet.Hoa.Nviet.rar",
       "previousVersion": "Base",
       "updateNote": "Cập nhật bản dịch đồng bộ mới nhất cho Nightreign Base cùng DLC The Forsaken Hollows."
     },
@@ -308,9 +465,9 @@
       "version": "v1.06 (Base)",
       "tag": "ACTION ADVENTURE",
       "category": "other",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/sekiro_hd.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/sekiro_hd.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/sekiro_hd.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/sekiro_hd.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg",
@@ -341,7 +498,7 @@
       "steamAppId": 814380,
       "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/814380/322401/63cf1fdf9c16536f04b08a5b1939909f7a99a340/1750586450/hls_264_master.m3u8?t=1603837979",
       "description": "Tựa game hành động phiêu lưu đạt giải Game of the Year của FromSoftware. Lấy bối cảnh vùng đất Ashina thời Chiến Quốc đầy máu lửa, bạn vào vai Sói (Wolf) — nhẫn giả cụt tay trung thành mang sứ mệnh bảo vệ Thiếu Chủ Long Huyết, chinh phục những màn đọ kiếm đỉnh cao xoay quanh cơ chế Đỡ đòn (Deflect) và Cấu Trúc (Posture).",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/sekiro.vh.zip"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/sekiro.vh.zip"
     },
     {
       "id": "nr_daybreak_vnm",
@@ -379,7 +536,7 @@
       "downloads": 0,
       "sizeLabel": "13.2 MB",
       "description": "Daybreak (tiền thân More Map Variations) là bản đại tu nội dung và bản đồ quy mô lớn dành cho Elden Ring: Nightreign. Mod mở rộng mạnh mẽ số lượng trùm, biến thể thành trì, điểm khám phá POI, vũ khí và hệ thống di vật giúp mỗi chuyến chinh phục Limveld luôn đầy bất ngờ.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Nightreign.Daybreak.2.1.9.Vi.t.Hoa.rar",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Nightreign.Daybreak.2.1.9.Vi.t.Hoa.rar",
       "updateNote": "Phát hành bản Việt hóa đầu tiên hỗ trợ Nightreign: Daybreak v2.1.9 (89 Field Boss & 100+ vũ khí mới)."
     },
     {
@@ -388,9 +545,9 @@
       "version": "v0.9.9.8",
       "tag": "VANILLA+ OVERHAUL",
       "category": "elden-ring",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/reborn.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/reborn.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/reborn.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/reborn.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_b51d116ccb4b033423d30f0c08c844767b3c013d.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_b1b91299d7e4b94201ac840aa64de54d9f5cb7f3.1920x1080.jpg"
@@ -418,7 +575,7 @@
       "downloads": 0,
       "sizeLabel": "9.3 MB",
       "description": "Elden Ring: Reborn là dự án đại tu theo hướng Vanilla+ công phu kéo dài 4 năm, mang đến trải nghiệm Elden Ring giàu chiều sâu và thử thách hơn mà không phá vỡ không khí gốc của FromSoftware. Từ hệ thống nội tại hạ boss, trao đổi Token đến cân bằng chiến đấu đều được trau chuốt tỉ mỉ.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Elden.Ring.Reborn.v0.9.9.8.Vi.t.Hoa.rar",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Elden.Ring.Reborn.v0.9.9.8.Vi.t.Hoa.rar",
       "updateNote": "Phát hành bản Việt hóa đầu tiên hỗ trợ Elden Ring: Reborn v0.9.9.8 (Nội tại hạ Boss & hệ thống Token)."
     },
     {
@@ -427,10 +584,10 @@
       "version": "v3.0.4",
       "tag": "MAJOR OVERHAUL",
       "category": "elden-ring",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_convergence.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nx_convergence.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_convergence.jpg",
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/Eden%20Ring%20The%20Convergence.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nx_convergence.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/Eden%20Ring%20The%20Convergence.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_dcdac9e4b26ac0ee5248bfd2967d764fd00cdb42.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_b51d116ccb4b033423d30f0c08c844767b3c013d.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_ef61b771ee6b269b1f0cb484233e07a0bfb5f81b.1920x1080.jpg"
@@ -458,7 +615,7 @@
       "downloads": 11,
       "sizeLabel": "28.3 MB",
       "description": "The Convergence là một trong những bản đại tu quy mô và công phu nhất từng được tạo ra cho Elden Ring. Bản mod tái định nghĩa hoàn toàn trải nghiệm nhập vai với hàng chục lớp nhân vật độc đáo, kho phép thuật đồ sộ, bản đồ cải tổ cùng cơ chế tiến trình mở giúp mỗi lần chơi lại đều mới mẻ.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/The.Convergence.3.0.4.Vi.t.Hoa.B.i.Nviet.rar",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/The.Convergence.3.0.4.Vi.t.Hoa.B.i.Nviet.rar",
       "previousVersion": "v3.0.2",
       "updateNote": "Cập nhật lên The Convergence v3.0.4 với đầy đủ class, phép thuật và đá khắc mới."
     },
@@ -468,9 +625,9 @@
       "version": "v3.6.8",
       "tag": "COMBAT OVERHAUL",
       "category": "elden-ring",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/Elden%20Ring%20Golden%20Age.png",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/Elden%20Ring%20Golden%20Age.png",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/Elden%20Ring%20Golden%20Age.png",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/Elden%20Ring%20Golden%20Age.png",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_c97bcad291f4f45d4be4594f34bd78921d961099.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_3c41384a24d86dddd58a8f61db77f9dc0bfda8b5.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_c27ceb209a6d3a215181b98e19dd8ab0632c4de3.1920x1080.jpg"
@@ -498,7 +655,7 @@
       "downloads": 14,
       "sizeLabel": "10.3 MB",
       "description": "Golden Age đại tu mạnh mẽ hệ thống chiến đấu và độ thử thách của Elden Ring, biến Lands Between thành đấu trường hành động mãn nhãn và khốc liệt. Với kho vũ khí làm lại moveset, loạt phép thuật hoành tráng và các trận đánh trùm tùy chỉnh, đây là lựa chọn hàng đầu cho người chơi kỳ cựu.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Golden.Age.3.6.8.Vi.t.Hoa.Nviet.rar",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Golden.Age.3.6.8.Vi.t.Hoa.Nviet.rar",
       "previousVersion": "v3.6.5",
       "updateNote": "Cập nhật Golden Age v3.6.8, bổ sung moveset vũ khí, bùa chú và tinh chỉnh thuật ngữ."
     },
@@ -508,9 +665,9 @@
       "version": "v2.3.11.4",
       "tag": "HARDCORE OVERHAUL",
       "category": "elden-ring",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_reforged.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nx_reforged.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_reforged.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nx_reforged.jpg",
         "https://erreforged.com/files/promo/1AWorldReforged.jpg",
         "https://erreforged.com/files/promo/2NewAndEngagingCombat.jpg",
         "https://erreforged.com/files/promo/3FreedomOfChoice.jpg",
@@ -536,10 +693,11 @@
       "requirements": "Elden Ring + Mod Reforged v2.3.11.4",
       "updatedAt": "12/2026",
       "translator": ".Nviet",
-      "downloads": 4,
+      "downloads": 5,
+      "baseDownloads": 4,
       "sizeLabel": "9.6 MB",
       "description": "Elden Ring Reforged (ERR) tập trung hoàn thiện chiều sâu gameplay và cân bằng lại toàn bộ hệ thống chiến đấu của trò chơi gốc. Không phá vỡ tinh thần FromSoftware, bản mod mở rộng kỹ thuật đỡ đòn, né tránh, chế tạo và tùy chỉnh độ khó đầy cuốn hút.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Elden.Ring.Reforged.v2.3.11.4.Vi.t.Hoa.rar",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Elden.Ring.Reforged.v2.3.11.4.Vi.t.Hoa.rar",
       "previousVersion": "v2.3.10",
       "updateNote": "Cập nhật sát phiên bản Elden Ring Reforged v2.3.11.4, bổ sung mô tả cơ chế mới."
     },
@@ -549,9 +707,9 @@
       "version": "v36.3",
       "tag": "HARDCORE OVERHAUL",
       "category": "elden-ring",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/Tarnished%20edition.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/Tarnished%20edition.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/Tarnished%20edition.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/Tarnished%20edition.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_e0316c76f8197405c1312d072b84331dd735d60b.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_9769407281276d7fd76d6221fe83c05defb0b998.1920x1080.jpg"
@@ -579,7 +737,7 @@
       "downloads": 0,
       "sizeLabel": "10.2 MB",
       "description": "Elden Ring: Tarnished Edition (ERTE) là bản mod tập trung tinh chỉnh độ khó, cân bằng chiến đấu và làm mới lộ trình khám phá. Mọi món trang bị, vật phẩm chế tạo và phản hồi chiến đấu đều được trau chuốt lại để mang đến thử thách chiến thuật đúng nghĩa.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/ERTE.v36.3.Vi.t.Hoa.rar"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/ERTE.v36.3.Vi.t.Hoa.rar"
     },
     {
       "id": "er_graceborne_vnm",
@@ -587,10 +745,10 @@
       "version": "v0.2.7.5",
       "tag": "BLOODBORNE PORT",
       "category": "elden-ring",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_graceborne.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nx_graceborne.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_graceborne.jpg",
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/GraceBorne.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nx_graceborne.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/GraceBorne.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_b51d116ccb4b033423d30f0c08c844767b3c013d.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_b1b91299d7e4b94201ac840aa64de54d9f5cb7f3.1920x1080.jpg"
       ],
@@ -613,10 +771,11 @@
       "requirements": "Elden Ring + Mod Graceborne v0.2.7.5",
       "updatedAt": "12/2026",
       "translator": ".Nviet",
-      "downloads": 2,
+      "downloads": 4,
+      "baseDownloads": 2,
       "sizeLabel": "23.1 MB",
       "description": "Graceborne là dự án chuyển đổi toàn diện đưa trải nghiệm Bloodborne vào trong Elden Ring. Loại bỏ lối đánh thủ khiên truyền thống, bạn sẽ hóa thân thành Thợ Săn với vũ khí biến hình, súng phản đòn và nhịp giao tranh dồn dập giữa màn đêm vĩnh hằng.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Elden.Ring.Graceborne.v0.2.7.5.Vi.t.Hoa.rar",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Elden.Ring.Graceborne.v0.2.7.5.Vi.t.Hoa.rar",
       "previousVersion": "v0.2.5",
       "updateNote": "Cập nhật tương thích Graceborne v0.2.7.5, bổ sung vũ khí biến hình và tinh chỉnh văn bản."
     },
@@ -626,9 +785,9 @@
       "version": "v0.4.1",
       "tag": "TOTAL COMBAT REMAKE",
       "category": "elden-ring",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/er_shura.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/er_shura.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/er_shura.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/er_shura.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_c97bcad291f4f45d4be4594f34bd78921d961099.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_dcdac9e4b26ac0ee5248bfd2967d764fd00cdb42.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_c27ceb209a6d3a215181b98e19dd8ab0632c4de3.1920x1080.jpg"
@@ -656,7 +815,7 @@
       "downloads": 1,
       "sizeLabel": "12.0 MB",
       "description": "Sword Heart Shura (Total Combat Remake) biến Elden Ring thành một tựa game hành động kiếm thuật nhịp độ siêu nhanh. Kết hợp tinh hoa đỡ đòn của Sekiro cùng hệ thống combo hoa mỹ, bản mod mang đến cảm giác chạm kiếm cực kỳ đã tay cùng chế độ Boss Rush tích hợp.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Sword.Heart.Shura.Vi.t.Hoa.rar"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Sword.Heart.Shura.Vi.t.Hoa.rar"
     },
     {
       "id": "er_elden_vins_vnm",
@@ -664,9 +823,9 @@
       "version": "v1.9.1",
       "tag": "FAST-PACED OVERHAUL",
       "category": "elden-ring",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/er_vins.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/er_vins.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/er_vins.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/er_vins.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_9769407281276d7fd76d6221fe83c05defb0b998.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_b51d116ccb4b033423d30f0c08c844767b3c013d.1920x1080.jpg"
@@ -693,7 +852,7 @@
       "downloads": 14,
       "sizeLabel": "10.1 MB",
       "description": "ELDEN VINS là bản mod đại tu chiến đấu tốc độ cao nổi tiếng cho Elden Ring. Bằng cách nâng tốc độ ra đòn, làm lại hàng loạt moveset vũ khí, Tro Chiến và phép thuật, bản mod biến mọi trận chiến tại Lands Between thành màn trình diễn combo mãn nhãn.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Elden.Vins.Viet.Hoa.Nviet.rar"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Elden.Vins.Viet.Hoa.Nviet.rar"
     },
     {
       "id": "nr_vins_vnm",
@@ -730,7 +889,7 @@
       "downloads": 0,
       "sizeLabel": "23.1 MB",
       "description": "Nightreign Vins là dự án mod riêng biệt dành cho Elden Ring: Nightreign (tách biệt hoàn toàn với Elden Vins của Elden Ring gốc), mang phong cách chiến đấu nhanh, mạnh và hoa mỹ vào trải nghiệm sinh tồn Nightreign.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/NightreignVins.Vi.t.Hoa.rar",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/NightreignVins.Vi.t.Hoa.rar",
       "previousVersion": "v1.4",
       "updateNote": "Nâng cấp bản Việt hóa tương thích Elden Vins Nightreign v1.5.2 cùng ảnh bìa mới."
     },
@@ -740,9 +899,9 @@
       "version": "v15.1",
       "tag": "MEGA MERGE PACK",
       "category": "elden-ring",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/er_frzn.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/er_frzn.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/er_frzn.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/er_frzn.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_9769407281276d7fd76d6221fe83c05defb0b998.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_3c41384a24d86dddd58a8f61db77f9dc0bfda8b5.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_ef61b771ee6b269b1f0cb484233e07a0bfb5f81b.1920x1080.jpg"
@@ -770,7 +929,7 @@
       "downloads": 4,
       "sizeLabel": "10.0 MB",
       "description": "FRZN Merge Modpack là siêu gói hợp nhất kết hợp mượt mà những bản mod chiến đấu và moveset được yêu thích nhất của Elden Ring vào chung một trải nghiệm ổn định, kèm cửa hàng riêng, triệu hồi mới và boss đặc biệt.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/FRZN.Merge.15.1.Vi.t.Hoa.rar"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/FRZN.Merge.15.1.Vi.t.Hoa.rar"
     },
     {
       "id": "sekiro_malevolence_vnm",
@@ -778,9 +937,9 @@
       "version": "v2.0",
       "tag": "COMPLETE OVERHAUL",
       "category": "sekiro",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/sk_malevolence.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/sk_malevolence.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/sk_malevolence.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/sk_malevolence.jpg",
         "https://staticdelivery.nexusmods.com/mods/2763/images/1819/1819-1794359772-643800154.png",
         "https://staticdelivery.nexusmods.com/mods/2763/images/1819/1819-1794359773-1835602843.png",
         "https://staticdelivery.nexusmods.com/mods/2763/images/1819/1819-1794359784-1469012286.png",
@@ -809,7 +968,7 @@
       "downloads": 4,
       "sizeLabel": "1.7 MB",
       "description": "Sekiro: Malevolence v2.0 là bản overhaul toàn diện mở rộng thế giới Ashina với hàng loạt trận đấu trùm hoàn toàn mới, khu vực bổ sung và cơ chế chiến đấu cải tiến sâu sắc dành cho những ai muốn trải nghiệm một Sekiro hoàn toàn tươi mới.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Sekiro.Malevolence.2.0.Vi.t.Hoa.rar"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Sekiro.Malevolence.2.0.Vi.t.Hoa.rar"
     },
     {
       "id": "sekiro_eternal_fire_vnm",
@@ -817,9 +976,9 @@
       "version": "v0.17.4",
       "tag": "COMBAT OVERHAUL",
       "category": "sekiro",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/sk_eternal_fire.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/sk_eternal_fire.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/sk_eternal_fire.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/sk_eternal_fire.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg"
@@ -846,7 +1005,7 @@
       "downloads": 5,
       "sizeLabel": "1.4 MB",
       "description": "Sekiro: Eternal Fire tập trung nâng tầm tốc độ và sự kịch tính của từng pha đọ kiếm. Với cơ chế né phản công mới, chuyển động linh hoạt hơn cùng dàn trùm được tăng cường mạnh mẽ, mỗi trận đấu đều là thử thách phản xạ nghẹt thở.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Sekiro.Ethernal.Fire.Vi.t.Hoa.rar"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Sekiro.Ethernal.Fire.Vi.t.Hoa.rar"
     },
     {
       "id": "sekiro_resurrection_vnm",
@@ -854,10 +1013,10 @@
       "version": "Mới nhất",
       "tag": "HARDCORE OVERHAUL",
       "category": "sekiro",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_resurrection.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nx_resurrection.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_resurrection.jpg",
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/sekiro%20resurrection.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nx_resurrection.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/sekiro%20resurrection.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_1e6f5540866a5564d65df915c22fe1e57e336a6f.1920x1080.jpg"
       ],
@@ -884,7 +1043,7 @@
       "downloads": 28,
       "sizeLabel": "3.6 MB",
       "description": "Sekiro: Resurrection tái thiết kế toàn bộ trải nghiệm chiến đấu của Sekiro theo hướng sâu sắc, chặt chẽ và đầy thử thách hơn. Từ lính thường đến các đại boss cuối game đều sở hữu chuỗi đòn mới buộc người chơi phải đọc chiêu và đỡ đòn chuẩn xác.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/resu.vh.zip"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/resu.vh.zip"
     },
     {
       "id": "sekiro_long_may_vnm",
@@ -892,10 +1051,10 @@
       "version": "Mới nhất",
       "tag": "EXTREME OVERHAUL",
       "category": "sekiro",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_longmay.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nx_longmay.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_longmay.jpg",
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/Sekiro%20Long%20May.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nx_longmay.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/Sekiro%20Long%20May.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg"
       ],
@@ -921,7 +1080,7 @@
       "downloads": 19,
       "sizeLabel": "1.3 MB",
       "description": "Long May the Shadows Reflect (LMTSR) là bài kiểm tra kỹ năng tối thượng trong Sekiro. Mọi con trùm đều lột xác với sức mạnh áp đảo và chuỗi đòn liên hoàn không khoan nhượng, đi kèm hệ thống võ kỹ nâng cấp cho phép bạn đáp trả đầy uy lực.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/longmay.vh.zip"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/longmay.vh.zip"
     },
     {
       "id": "sekiro_elden_art_vnm",
@@ -929,10 +1088,10 @@
       "version": "Mới nhất",
       "tag": "COMBAT ARTS",
       "category": "sekiro",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_eldenarts.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nx_eldenarts.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/nx_eldenarts.jpg",
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/elden%20art.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nx_eldenarts.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/elden%20art.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_1e6f5540866a5564d65df915c22fe1e57e336a6f.1920x1080.jpg"
       ],
@@ -958,7 +1117,7 @@
       "downloads": 16,
       "sizeLabel": "1.5 MB",
       "description": "Sekiro: Elden Arts kết hợp tinh hoa tuyệt kỹ của Elden Ring với lối chiến đấu tốc độ cao của Sekiro. Trải nghiệm cảm giác tung ra những chiêu thức biểu tượng của Lands Between ngay giữa vùng đất Ashina.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/elden.art.zip"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/elden.art.zip"
     },
     {
       "id": "sekiro_inner_demon_vnm",
@@ -966,9 +1125,9 @@
       "version": "Mới nhất",
       "tag": "BOSS OVERHAUL",
       "category": "sekiro",
-      "poster": "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/inner%20demon.jpg",
+      "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/inner%20demon.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/viet7658-del/Souls-Mod-Storage/main/images/inner%20demon.jpg",
+        "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/inner%20demon.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_1e6f5540866a5564d65df915c22fe1e57e336a6f.1920x1080.jpg"
@@ -995,7 +1154,7 @@
       "downloads": 5,
       "sizeLabel": "1.4 MB",
       "description": "Sekiro: Inner Demon tập trung nâng tầm độ kịch tính cho những trận đối đầu trùm kinh điển nhất trong Sekiro, mang đến các chuỗi chiêu thức biến ảo và áp lực chiến đấu căng thẳng tới từng nhịp đỡ kiếm.",
-      "download_url": "https://github.com/viet7658-del/Souls-Mod-Storage/releases/download/v1.0/Inner.demon.zip"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Inner.demon.zip"
     }
   ]
 }
