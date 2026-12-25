@@ -491,14 +491,16 @@
         "Giao diện chiến đấu & Thử thách Boss"
       ],
       "requirements": "Sekiro: Shadows Die Twice v1.06",
-      "updatedAt": "04/2026",
+      "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 12,
-      "sizeLabel": "1.5 MB",
+      "baseDownloads": 12,
+      "sizeLabel": "1.4 MB",
       "steamAppId": 814380,
       "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/814380/322401/63cf1fdf9c16536f04b08a5b1939909f7a99a340/1750586450/hls_264_master.m3u8?t=1603837979",
       "description": "Tựa game hành động phiêu lưu đạt giải Game of the Year của FromSoftware. Lấy bối cảnh vùng đất Ashina thời Chiến Quốc đầy máu lửa, bạn vào vai Sói (Wolf) — nhẫn giả cụt tay trung thành mang sứ mệnh bảo vệ Thiếu Chủ Long Huyết, chinh phục những màn đọ kiếm đỉnh cao xoay quanh cơ chế Đỡ đòn (Deflect) và Cấu Trúc (Posture).",
-      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/sekiro.vh.zip"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Sekiro.Base.Vi.t.Hoa.rar",
+      "updateNote": "Đóng gói lại chuẩn .rar gọn nhẹ (1.4 MB) và hoàn thiện bản dịch Sekiro Base v1.06."
     },
     {
       "id": "nr_daybreak_vnm",
@@ -934,7 +936,7 @@
     {
       "id": "sekiro_malevolence_vnm",
       "name": "Sekiro: Malevolence",
-      "version": "v2.0",
+      "version": "v2.0.2",
       "tag": "COMPLETE OVERHAUL",
       "category": "sekiro",
       "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/sk_malevolence.jpg",
@@ -946,7 +948,7 @@
         "https://staticdelivery.nexusmods.com/mods/2763/images/1819/1819-1794359781-1153744794.png"
       ],
       "features": [
-        "v2.0",
+        "v2.0.2",
         "Boss Mới",
         "Khu Vực Mới",
         "Võ Kỹ Mới"
@@ -954,21 +956,24 @@
       "highlights": [
         "Đại tu quy mô lớn cho Sekiro với các khu vực mới, tiểu boss mới và những con trùm hoàn toàn mới như Shihan.",
         "Làm lại moveset của dàn trùm kinh điển kèm cơ chế phản công, chuỗi combo và võ kỹ mới cho Sói.",
-        "Bản Việt hóa v2.0 chuyển ngữ đầy đủ tên boss, vật phẩm, võ kỹ và chỉ dẫn cơ chế mới."
+        "Bản Việt hóa v2.0.2 chuyển ngữ đầy đủ tên boss, vật phẩm, võ kỹ và chỉ dẫn cơ chế mới."
       ],
       "translationScope": [
         "Võ kỹ mới & Nhẫn cụ nâng cấp",
         "Tên & Mô tả các Boss/Khu vực mới",
-        "Vật phẩm đặc biệt bản v2.0",
+        "Vật phẩm đặc biệt bản v2.0.2",
         "Hội thoại & Giao diện chiến đấu"
       ],
-      "requirements": "Sekiro v1.06 + Mod Malevolence v2.0",
-      "updatedAt": "10/2026",
+      "requirements": "Sekiro v1.06 + Mod Malevolence v2.0.2",
+      "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 4,
-      "sizeLabel": "1.7 MB",
-      "description": "Sekiro: Malevolence v2.0 là bản overhaul toàn diện mở rộng thế giới Ashina với hàng loạt trận đấu trùm hoàn toàn mới, khu vực bổ sung và cơ chế chiến đấu cải tiến sâu sắc dành cho những ai muốn trải nghiệm một Sekiro hoàn toàn tươi mới.",
-      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Sekiro.Malevolence.2.0.Vi.t.Hoa.rar"
+      "baseDownloads": 4,
+      "sizeLabel": "1.8 MB",
+      "description": "Sekiro: Malevolence v2.0.2 là bản overhaul toàn diện mở rộng thế giới Ashina với hàng loạt trận đấu trùm hoàn toàn mới, khu vực bổ sung và cơ chế chiến đấu cải tiến sâu sắc dành cho những ai muốn trải nghiệm một Sekiro hoàn toàn tươi mới.",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Sekiro.Malevolence.2.0.2.Vi.t.Hoa.rar",
+      "previousVersion": "v2.0",
+      "updateNote": "Cập nhật bản Việt hóa tương thích Sekiro: Malevolence v2.0.2."
     },
     {
       "id": "sekiro_eternal_fire_vnm",
@@ -984,6 +989,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg"
       ],
       "features": [
+        "v0.17.4",
         "Tốc Độ Cao",
         "Boss Nâng Cấp",
         "Phản Đòn Mới"
@@ -999,13 +1005,15 @@
         "Tên trùm nâng cấp & Thử thách",
         "Font & Giao diện tiếng Việt chuẩn"
       ],
-      "requirements": "Sekiro v1.06 + Mod Eternal Fire",
-      "updatedAt": "07/2026",
+      "requirements": "Sekiro v1.06 + Mod Eternal Fire v0.17.4",
+      "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 5,
+      "baseDownloads": 5,
       "sizeLabel": "1.4 MB",
       "description": "Sekiro: Eternal Fire tập trung nâng tầm tốc độ và sự kịch tính của từng pha đọ kiếm. Với cơ chế né phản công mới, chuyển động linh hoạt hơn cùng dàn trùm được tăng cường mạnh mẽ, mỗi trận đấu đều là thử thách phản xạ nghẹt thở.",
-      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Sekiro.Ethernal.Fire.Vi.t.Hoa.rar"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Sekiro.Ethernal.Fire.Vi.t.Hoa.v0.17.4.rar",
+      "updateNote": "Đóng gói lại & đồng bộ bản Việt hóa Sekiro: Eternal Fire v0.17.4."
     },
     {
       "id": "sekiro_resurrection_vnm",
@@ -1038,12 +1046,14 @@
         "Đồng bộ đầy đủ bản dịch nền Sekiro"
       ],
       "requirements": "Sekiro v1.06 + Mod Resurrection",
-      "updatedAt": "04/2026",
+      "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 28,
-      "sizeLabel": "3.6 MB",
+      "baseDownloads": 28,
+      "sizeLabel": "3.5 MB",
       "description": "Sekiro: Resurrection tái thiết kế toàn bộ trải nghiệm chiến đấu của Sekiro theo hướng sâu sắc, chặt chẽ và đầy thử thách hơn. Từ lính thường đến các đại boss cuối game đều sở hữu chuỗi đòn mới buộc người chơi phải đọc chiêu và đỡ đòn chuẩn xác.",
-      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/resu.vh.zip"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Resurrection.Vi.t.Hoa.rar",
+      "updateNote": "Cập nhật & đóng gói lại chuẩn .rar bản Việt hóa Sekiro: Resurrection."
     },
     {
       "id": "sekiro_long_may_vnm",
@@ -1075,17 +1085,19 @@
         "Toàn bộ hội thoại & Menu tiếng Việt"
       ],
       "requirements": "Sekiro v1.06 + Mod LMTSR",
-      "updatedAt": "04/2026",
+      "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 19,
-      "sizeLabel": "1.3 MB",
+      "baseDownloads": 19,
+      "sizeLabel": "2.0 MB",
       "description": "Long May the Shadows Reflect (LMTSR) là bài kiểm tra kỹ năng tối thượng trong Sekiro. Mọi con trùm đều lột xác với sức mạnh áp đảo và chuỗi đòn liên hoàn không khoan nhượng, đi kèm hệ thống võ kỹ nâng cấp cho phép bạn đáp trả đầy uy lực.",
-      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/longmay.vh.zip"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Long.May.Vi.t.Hoa.rar",
+      "updateNote": "Cập nhật & đóng gói lại chuẩn .rar bản Việt hóa Long May the Shadows Reflect."
     },
     {
       "id": "sekiro_elden_art_vnm",
       "name": "Sekiro: Elden Arts",
-      "version": "Mới nhất",
+      "version": "v2.3",
       "tag": "COMBAT ARTS",
       "category": "sekiro",
       "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nx_eldenarts.jpg",
@@ -1096,6 +1108,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_1e6f5540866a5564d65df915c22fe1e57e336a6f.1920x1080.jpg"
       ],
       "features": [
+        "v2.3",
         "Võ Kỹ Elden Ring",
         "Hiệu Ứng Đẹp",
         "Combo Mượt"
@@ -1106,23 +1119,25 @@
         "Cân bằng hợp lý để giữ nguyên độ căng thẳng trong các màn đấu trùm Ashina."
       ],
       "translationScope": [
-        "Tên & Mô tả toàn bộ Võ Kỹ Elden Arts",
+        "Tên & Mô tả toàn bộ Võ Kỹ Elden Arts v2.3",
         "Nhẫn cụ & Tuyệt kỹ mới",
         "Menu trang bị & Bảng kỹ năng",
         "Tương thích chuẩn bản dịch Sekiro"
       ],
-      "requirements": "Sekiro v1.06 + Mod Elden Arts",
-      "updatedAt": "04/2026",
+      "requirements": "Sekiro v1.06 + Mod Elden Arts v2.3",
+      "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 16,
-      "sizeLabel": "1.5 MB",
+      "baseDownloads": 16,
+      "sizeLabel": "1.2 MB",
       "description": "Sekiro: Elden Arts kết hợp tinh hoa tuyệt kỹ của Elden Ring với lối chiến đấu tốc độ cao của Sekiro. Trải nghiệm cảm giác tung ra những chiêu thức biểu tượng của Lands Between ngay giữa vùng đất Ashina.",
-      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/elden.art.zip"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Elden.Art.Vi.t.Hoa.v2.3.rar",
+      "updateNote": "Cập nhật bản Việt hóa hỗ trợ Sekiro: Elden Arts v2.3."
     },
     {
       "id": "sekiro_inner_demon_vnm",
       "name": "Sekiro: Inner Demon",
-      "version": "Mới nhất",
+      "version": "v1.1.10",
       "tag": "BOSS OVERHAUL",
       "category": "sekiro",
       "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/inner%20demon.jpg",
@@ -1133,6 +1148,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_1e6f5540866a5564d65df915c22fe1e57e336a6f.1920x1080.jpg"
       ],
       "features": [
+        "v1.1.10",
         "Boss Nội Tâm",
         "Thử Thách Mới",
         "Đỡ Đòn Chuẩn"
@@ -1143,18 +1159,20 @@
         "Nhẹ gọn, dễ cài đặt và hoàn hảo cho những buổi luyện tay đấu boss tốc độ cao."
       ],
       "translationScope": [
-        "Tên & Mô tả các Boss Inner Demon",
+        "Tên & Mô tả các Boss Inner Demon v1.1.10",
         "Võ kỹ & Vật phẩm liên quan",
         "Giao diện thử thách Ký Ức",
         "Font & Văn bản tiếng Việt đồng bộ"
       ],
-      "requirements": "Sekiro v1.06 + Mod Inner Demon",
-      "updatedAt": "04/2026",
+      "requirements": "Sekiro v1.06 + Mod Inner Demon v1.1.10",
+      "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 5,
-      "sizeLabel": "1.4 MB",
+      "baseDownloads": 5,
+      "sizeLabel": "1.1 MB",
       "description": "Sekiro: Inner Demon tập trung nâng tầm độ kịch tính cho những trận đối đầu trùm kinh điển nhất trong Sekiro, mang đến các chuỗi chiêu thức biến ảo và áp lực chiến đấu căng thẳng tới từng nhịp đỡ kiếm.",
-      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Inner.demon.zip"
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Inner.Demon.Vi.t.Hoa.1.1.10.rar",
+      "updateNote": "Cập nhật bản Việt hóa hỗ trợ Sekiro: Inner Demon v1.1.10."
     }
   ]
 }
