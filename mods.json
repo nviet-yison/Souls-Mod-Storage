@@ -3,6 +3,52 @@
   "updatedAt": "2026-12-26",
   "items": [
     {
+      "id": "enshrouded_vnm",
+      "name": "Enshrouded",
+      "version": "v1.0 (Test)",
+      "tag": "SURVIVAL ACTION RPG",
+      "category": "other",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/60e46c05fe4ca9a8b930919d8c4f73b25df09c1f/capsule_616x353_2x.jpg",
+      "gallery": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/60e46c05fe4ca9a8b930919d8c4f73b25df09c1f/capsule_616x353_2x.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/09a1e99c47ba7ffb2413c4708a9f5fbef1397652/ss_09a1e99c47ba7ffb2413c4708a9f5fbef1397652.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/5d3de290f5b9fc2b850260c73483e15f501087f7/ss_5d3de290f5b9fc2b850260c73483e15f501087f7.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/962286f68343e1d42d6868079b617b7e7e384fca/ss_962286f68343e1d42d6868079b617b7e7e384fca.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/507e6719722e1094417e953a1274110deecc3397/ss_507e6719722e1094417e953a1274110deecc3397.1920x1080.jpg"
+      ],
+      "features": [
+        "Sinh Tồn",
+        "Hành Động RPG",
+        "Xây Dựng Voxel",
+        "Co-op 1-16 Người"
+      ],
+      "highlights": [
+        "Bản thử nghiệm kỹ thuật Việt hóa Enshrouded v1.0 qua cơ chế tự vá KFC4 1-click chạy ngầm của Funtan.",
+        "Tích hợp trọn bộ 4 kiểu font gốc Harmonique Display đã Việt hóa đầy đủ 134/134 dấu tiếng Việt.",
+        "Không chạm sửa các tệp .dat dung lượng lớn, sao lưu nhẹ và gỡ sạch nguyên bản chỉ trong 1 giây."
+      ],
+      "translationScope": [
+        "Giao diện Menu chính & Các mục Cài đặt cơ bản (Bản Test)",
+        "4 kiểu font gốc Harmonique Display Việt hóa đủ 134/134 ký tự",
+        "Cơ chế vá tự động theo tag_hash tương thích các bản cập nhật"
+      ],
+      "requirements": "Game gốc Enshrouded v1.0 (PC / Steam)",
+      "updatedAt": "12/2026",
+      "translator": ".Nviet",
+      "downloads": 0,
+      "sizeLabel": "6.8 MB",
+      "expectedFiles": [
+        "enshrouded.exe",
+        "enshrouded.kfc"
+      ],
+      "steamAppId": 1203620,
+      "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/1203620/857842467/c7f915630fec65980651e009266b02acdbeb060f/1791996968/hls_264_master.m3u8",
+      "description": "Enshrouded là tựa game sinh tồn hành động nhập vai kết hợp xây dựng thế giới mở Voxel dành cho tối đa 16 người chơi. Trong vai Flameborn — tia hy vọng cuối cùng của một chủng tộc đang lụi tàn, bạn sẽ tỉnh dậy giữa vương quốc Embervale bị màn sương mù Shroud nuốt chửng, chiến đấu với quái vật, dựng nên những công trình kỳ vĩ và thắp lại ngọn lửa cổ xưa.",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Enshrouded.Vi.t.Hoa.rar",
+      "updateNote": "Phát hành bản thử nghiệm kỹ thuật Việt hóa Enshrouded v1.0 (Menu chính + 4 font Harmonique Display 134/134 tiếng Việt).",
+      "gameUrl": "https://store.steampowered.com/app/1203620/"
+    },
+    {
       "id": "valheim_vnm",
       "name": "Valheim",
       "version": "v1.0",
