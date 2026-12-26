@@ -3,6 +3,51 @@
   "updatedAt": "2026-12-26",
   "items": [
     {
+      "id": "nrftw_vnm",
+      "name": "No Rest for the Wicked",
+      "version": "v0.1 (Test)",
+      "tag": "ACTION RPG",
+      "category": "other",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/05ce6d495f248d8e4d6419b93f531537183118d1/capsule_616x353_2x.jpg",
+      "gallery": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/05ce6d495f248d8e4d6419b93f531537183118d1/capsule_616x353_2x.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/079327abaf4866604f9f77200ded37da18d7089e/ss_079327abaf4866604f9f77200ded37da18d7089e.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/56066f44f29e8b042c482e0b0680bc101bf1ecd5/ss_56066f44f29e8b042c482e0b0680bc101bf1ecd5.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/1163c9191d2261d845aa96cbc011ed6490182ae8/ss_1163c9191d2261d845aa96cbc011ed6490182ae8.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/5b7da66aa69e175a215b52a4461c1d3748ec571e/ss_5b7da66aa69e175a215b52a4461c1d3748ec571e.1920x1080.jpg"
+      ],
+      "features": [
+        "Hành Động RPG",
+        "Souls-like",
+        "Co-op",
+        "Xuyên Update EA"
+      ],
+      "highlights": [
+        "Bản thử nghiệm kỹ thuật Việt hóa No Rest for the Wicked qua plugin BepInEx 6 IL2CPP (Unity 6), không chạm sửa 39 GB tệp gốc của game.",
+        "Tích hợp sẵn 4 font tiếng Việt đủ 134/134 dấu (NotoSerif & Asap) tự động gắn vào TextMeshPro lúc khởi động.",
+        "Tương thích xuyên mọi bản cập nhật Early Access, cài đặt và gỡ sạch 1-click trực tiếp qua Funtan."
+      ],
+      "translationScope": [
+        "Menu Chính, Chọn Độ Khó, Màn Hình Cõi Giới & Toàn Bộ Cài Đặt (Bản Test)",
+        "Bộ 4 font tiếng Việt đủ 134/134 dấu (NotoSerif & Asap)",
+        "Cơ chế hook LocalizedMessage theo key tương thích các bản cập nhật Early Access"
+      ],
+      "requirements": "Game gốc No Rest for the Wicked (PC / Steam)",
+      "updatedAt": "12/2026",
+      "translator": ".Nviet",
+      "downloads": 0,
+      "sizeLabel": "38 MB",
+      "expectedFiles": [
+        "NoRestForTheWicked.exe"
+      ],
+      "steamAppId": 1371980,
+      "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/1371980/488625512/5690cd66515b87b74e708c908b6243c2b176274c/1789376658/hls_264_master.m3u8",
+      "description": "No Rest for the Wicked là tựa game hành động nhập vai đầy tàn khốc đến từ Moon Studios. Năm 841, khi Quốc vương Harol băng hà và dịch bệnh Pestilence trỗi dậy trên hòn đảo Isola Sacra, bạn vào vai một chiến binh thánh chiến Cerim mang sứ mệnh tiêu diệt dịch họa giữa những âm mưu chính trị đẫm máu.",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/No.Rest.for.the.Wicked.Vi.t.Hoa.rar",
+      "updateNote": "Phát hành bản thử nghiệm kỹ thuật (PoC) Việt hóa No Rest for the Wicked qua BepInEx 6 IL2CPP (Menu chính, Cài đặt + 4 font 134/134 dấu Việt).",
+      "gameUrl": "https://store.steampowered.com/app/1371980/"
+    },
+    {
       "id": "enshrouded_vnm",
       "name": "Enshrouded",
       "version": "v1.0",
