@@ -5,7 +5,7 @@
     {
       "id": "enshrouded_vnm",
       "name": "Enshrouded",
-      "version": "v1.0 (Test)",
+      "version": "v1.0",
       "tag": "SURVIVAL ACTION RPG",
       "category": "other",
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/60e46c05fe4ca9a8b930919d8c4f73b25df09c1f/capsule_616x353_2x.jpg",
@@ -23,29 +23,30 @@
         "Co-op 1-16 Người"
       ],
       "highlights": [
-        "Bản thử nghiệm kỹ thuật Việt hóa Enshrouded v1.0 qua cơ chế tự vá KFC4 1-click chạy ngầm của Funtan.",
-        "Tích hợp trọn bộ 4 kiểu font gốc Harmonique Display đã Việt hóa đầy đủ 134/134 dấu tiếng Việt.",
-        "Không chạm sửa các tệp .dat dung lượng lớn, sao lưu nhẹ và gỡ sạch nguyên bản chỉ trong 1 giây."
+        "Chuyển ngữ trọn vẹn hơn 17.000 dòng nội dung (~220.000 từ) cho Enshrouded v1.0, đồng bộ xuyên suốt từ giao diện, kỹ năng, vật phẩm đến toàn bộ hội thoại NPC và biên niên sử Embervale.",
+        "Tích hợp trọn bộ 4 kiểu font gốc Harmonique Display đã chế dấu tiếng Việt đầy đủ 134/134 ký tự sắc nét, giữ nguyên phong cách nghệ thuật của game.",
+        "Cài đặt và gỡ bỏ tự động 1-click chạy ngầm qua Funtan (tự vá KFC4 theo hash, không chạm vào các tệp .dat gốc dung lượng lớn, tương thích các bản cập nhật sau này)."
       ],
       "translationScope": [
-        "Giao diện Menu chính & Các mục Cài đặt cơ bản (Bản Test)",
-        "4 kiểu font gốc Harmonique Display Việt hóa đủ 134/134 ký tự",
-        "Cơ chế vá tự động theo tag_hash tương thích các bản cập nhật"
+        "100% Hội thoại NPC, Nhiệm vụ & Biên niên sử Lore",
+        "Toàn bộ Vật phẩm, Vũ khí, Giáp, Kỹ năng & Công trình Voxel",
+        "Đầy đủ các vùng đất đến tận Enshrouded v1.0 (giữ nguyên tên Boss dễ tra cứu)",
+        "Bộ 4 font gốc Harmonique Display chế dấu 134/134 tiếng Việt"
       ],
       "requirements": "Game gốc Enshrouded v1.0 (PC / Steam)",
       "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 0,
-      "sizeLabel": "6.8 MB",
+      "sizeLabel": "7.4 MB",
       "expectedFiles": [
         "enshrouded.exe",
         "enshrouded.kfc"
       ],
       "steamAppId": 1203620,
       "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/1203620/857842467/c7f915630fec65980651e009266b02acdbeb060f/1791996968/hls_264_master.m3u8",
-      "description": "Enshrouded là tựa game sinh tồn hành động nhập vai kết hợp xây dựng thế giới mở Voxel dành cho tối đa 16 người chơi. Trong vai Flameborn — tia hy vọng cuối cùng của một chủng tộc đang lụi tàn, bạn sẽ tỉnh dậy giữa vương quốc Embervale bị màn sương mù Shroud nuốt chửng, chiến đấu với quái vật, dựng nên những công trình kỳ vĩ và thắp lại ngọn lửa cổ xưa.",
+      "description": "Enshrouded là tựa game sinh tồn hành động nhập vai kết hợp xây dựng thế giới mở Voxel dành cho tối đa 16 người chơi. Trong vai Flameborn — tia hy vọng cuối cùng của một chủng tộc đang lụi tàn, bạn sẽ tỉnh dậy giữa vương quốc Embervale bị Màn Sương Chết nuốt chửng, chiến đấu với quái vật, dựng nên những công trình kỳ vĩ và thắp lại ngọn lửa cổ xưa.",
       "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Enshrouded.Vi.t.Hoa.rar",
-      "updateNote": "Phát hành bản thử nghiệm kỹ thuật Việt hóa Enshrouded v1.0 (Menu chính + 4 font Harmonique Display 134/134 tiếng Việt).",
+      "updateNote": "Phát hành bản Việt hóa hoàn chỉnh 100% cho Enshrouded v1.0 (hơn 17.000 dòng, ~220.000 từ) kèm trọn bộ 4 font Harmonique Display Việt hóa.",
       "gameUrl": "https://store.steampowered.com/app/1203620/"
     },
     {
