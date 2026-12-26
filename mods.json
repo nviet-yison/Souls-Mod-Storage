@@ -3,6 +3,52 @@
   "updatedAt": "2026-12-26",
   "items": [
     {
+      "id": "valheim_vnm",
+      "name": "Valheim",
+      "version": "v1.0",
+      "tag": "VIKING SURVIVAL",
+      "category": "other",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/8da3c04f8f09236af2a84f01e708a7d76ac7175c/capsule_616x353_2x.jpg",
+      "gallery": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/8da3c04f8f09236af2a84f01e708a7d76ac7175c/capsule_616x353_2x.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/5a31353178f635b67f0c8720ebb8a1a95b637276/ss_5a31353178f635b67f0c8720ebb8a1a95b637276.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/bc7c361dab1780543a3ceca50c8fba831e5bc8db/ss_bc7c361dab1780543a3ceca50c8fba831e5bc8db.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/ss_a600a7d4ca954543e22f571a9629521a13f82143.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/f7a47b4bd150ce1a2c6ec88f7d79fd57e7c538c8/ss_f7a47b4bd150ce1a2c6ec88f7d79fd57e7c538c8.1920x1080.jpg"
+      ],
+      "features": [
+        "Sinh Tồn",
+        "Thế Giới Mở",
+        "Co-op 1-10 Người",
+        "Thần Thoại Bắc Âu"
+      ],
+      "highlights": [
+        "Chuyển ngữ trọn vẹn hơn 6.000 dòng nội dung cho Valheim v1.0, bao phủ đầy đủ các vùng đất từ Thảo Nguyên, Rừng Đen, Vùng Sương Mù, Vùng Tro Tàn (Ashlands) đến Cực Bắc Băng Giá (Deep North).",
+        "Tích hợp bộ font Bắc Âu tiếng Việt sắc nét (Norse-VI & Barlow) cùng phụ đề tiếng Việt cho phim mở đầu và kết thúc.",
+        "Đóng gói gọn nhẹ qua plugin BepInEx (chưa tới 1 MB), không chạm sửa tệp gốc của game, cài đặt và gỡ sạch chỉ với 1 bấm."
+      ],
+      "translationScope": [
+        "100% Hội thoại Hugin, Munin, Bia cổ ngữ & Lore",
+        "Toàn bộ Vật phẩm, Vũ khí, Giáp, Công thức & Xây dựng",
+        "Đầy đủ nội dung Ashlands & Deep North (v1.0)",
+        "Font Bắc Âu tiếng Việt & Phụ đề Intro / Outro"
+      ],
+      "requirements": "Game gốc Valheim (PC / Steam)",
+      "updatedAt": "12/2026",
+      "translator": ".Nviet",
+      "downloads": 0,
+      "sizeLabel": "0.8 MB",
+      "expectedFiles": [
+        "valheim.exe"
+      ],
+      "steamAppId": 892970,
+      "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/892970/1773403435/2417a8f159c3b08912ee0c08e6a78d70452a083f/1788934690/hls_264_master.m3u8?t=1788958575",
+      "description": "Valheim là tựa game sinh tồn thế giới mở mang đậm cảm hứng thần thoại Bắc Âu dành cho 1 đến 10 người chơi. Trong vai chiến binh tử trận được Valkyrie đưa tới thế giới thứ mười đầy khắc nghiệt, bạn sẽ khám phá vùng đất mênh mông được tạo ngẫu nhiên, dựng pháo đài, đóng chiến thuyền, chế tạo vũ khí và hạ gục những kẻ thù cổ xưa của Odin để xứng đáng bước vào sảnh đường Valhalla.",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Valheim.Vi.t.Hoa.rar",
+      "updateNote": "Phát hành gói Việt hóa Valheim v1.0 đầy đủ Ashlands & Deep North kèm font Norse-VI và phụ đề Intro/Outro.",
+      "gameUrl": "https://store.steampowered.com/app/892970/"
+    },
+    {
       "id": "er_convergence_merge_vnm",
       "name": "The Convergence Merge",
       "version": "v7.3.9",
@@ -387,7 +433,7 @@
     {
       "id": "false_hero_vnm",
       "name": "False Hero",
-      "version": "v1.0",
+      "version": "v1.1",
       "tag": "INDIE SOULSLIKE",
       "category": "other",
       "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/false-hero.jpg",
@@ -418,13 +464,28 @@
       "requirements": "Game gốc False Hero (PC / Steam)",
       "updatedAt": "12/2026",
       "translator": ".Nviet",
-      "downloads": 0,
+      "downloads": 1,
+      "baseDownloads": 1,
       "sizeLabel": "12.1 MB",
+      "postInstallCmd": [
+        "_runtime/python.exe",
+        "-I",
+        "_runtime/patch_false_hero.py",
+        "{target}"
+      ],
+      "preUninstallCmd": [
+        "_runtime/python.exe",
+        "-I",
+        "_runtime/patch_false_hero.py",
+        "--uninstall",
+        "{target}"
+      ],
       "steamAppId": 2538870,
       "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/2538870/1480946697/f88faa949114a25a14a0ed5522334ba653a4a199/1790084131/hls_264_master.m3u8?t=1790085483",
       "description": "False Hero là tựa game phiêu lưu hành động soulslike tốc độ cao do nhà phát triển độc lập tạo nên, mang đậm tinh thần cổ điển u ám. Trong vai kẻ mang mặt nạ bí ẩn tiến vào Vùng Đất Thần Linh mục nát, bạn phải làm chủ nhịp chiến đấu khốc liệt, đoạt lấy chiêu thức của chính kẻ thù và lựa chọn chiến đấu vì các vị thần hay trở thành sứ đồ của Tử Thần.",
       "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/False.Hero.Vi.t.Hoa.rar",
-      "updateNote": "Tối ưu lại gói Việt hóa gọn nhẹ hơn (12.1 MB), giữ nguyên đầy đủ cốt truyện và chiêu thức.",
+      "previousVersion": "v1.0",
+      "updateNote": "Nâng cấp gói Việt hóa tích hợp tự động vá ngầm 1 bấm và hỗ trợ gỡ sạch về nguyên bản (12.1 MB).",
       "gameUrl": "https://store.steampowered.com/app/2538870/"
     },
     {
