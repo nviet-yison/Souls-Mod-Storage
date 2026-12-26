@@ -5,7 +5,7 @@
     {
       "id": "nrftw_vnm",
       "name": "No Rest for the Wicked",
-      "version": "v0.1 (Test)",
+      "version": "v1.0",
       "tag": "ACTION RPG",
       "category": "other",
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/05ce6d495f248d8e4d6419b93f531537183118d1/capsule_616x353_2x.jpg",
@@ -23,28 +23,29 @@
         "Xuyên Update EA"
       ],
       "highlights": [
-        "Bản thử nghiệm kỹ thuật Việt hóa No Rest for the Wicked qua plugin BepInEx 6 IL2CPP (Unity 6), không chạm sửa 39 GB tệp gốc của game.",
-        "Tích hợp sẵn 4 font tiếng Việt đủ 134/134 dấu (NotoSerif & Asap) tự động gắn vào TextMeshPro lúc khởi động.",
-        "Tương thích xuyên mọi bản cập nhật Early Access, cài đặt và gỡ sạch 1-click trực tiếp qua Funtan."
+        "Chuyển ngữ hoàn chỉnh 100% hơn 14.000 dòng nội dung (~136.200 từ) đến tận bản The Breach & Co-op, bao phủ toàn bộ giao diện, vũ khí, giáp, Rune, phù phép, hội thoại NPC, phụ đề cắt cảnh và biên niên sử Isola Sacra.",
+        "Chế dấu tiếng Việt 134/134 trực tiếp vào 2 bộ font gốc của game (Arcon-Regular & Marcellus SC) giữ nguyên 100% độ mảnh, nét chữ La Mã và phong cách nghệ thuật nguyên bản.",
+        "Chạy qua plugin BepInEx 6 IL2CPP (Unity 6) không chạm sửa 39 GB tệp gốc, tương thích xuyên các bản cập nhật Early Access và cài/gỡ sạch 1-click qua Funtan."
       ],
       "translationScope": [
-        "Menu Chính, Chọn Độ Khó, Màn Hình Cõi Giới & Toàn Bộ Cài Đặt (Bản Test)",
-        "Bộ 4 font tiếng Việt đủ 134/134 dấu (NotoSerif & Asap)",
-        "Cơ chế hook LocalizedMessage theo key tương thích các bản cập nhật Early Access"
+        "100% Cốt truyện, Hội thoại NPC, Phụ đề phim cắt cảnh & Lore",
+        "Toàn bộ Vật phẩm, Vũ khí, Giáp, Rune, Phù phép & Đấu Trường Crucible",
+        "Đầy đủ nội dung The Breach & Co-op (giữ nguyên tên Boss, Whisper, Fallen Ember)",
+        "2 bộ font gốc Arcon-Regular & Marcellus SC chế dấu tiếng Việt 134/134"
       ],
       "requirements": "Game gốc No Rest for the Wicked (PC / Steam)",
       "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 0,
-      "sizeLabel": "38 MB",
+      "sizeLabel": "39 MB",
       "expectedFiles": [
         "NoRestForTheWicked.exe"
       ],
       "steamAppId": 1371980,
       "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/1371980/488625512/5690cd66515b87b74e708c908b6243c2b176274c/1789376658/hls_264_master.m3u8",
-      "description": "No Rest for the Wicked là tựa game hành động nhập vai đầy tàn khốc đến từ Moon Studios. Năm 841, khi Quốc vương Harol băng hà và dịch bệnh Pestilence trỗi dậy trên hòn đảo Isola Sacra, bạn vào vai một chiến binh thánh chiến Cerim mang sứ mệnh tiêu diệt dịch họa giữa những âm mưu chính trị đẫm máu.",
+      "description": "No Rest for the Wicked là tựa game hành động nhập vai đầy tàn khốc đến từ Moon Studios. Năm 841, khi Quốc vương Harol băng hà và Dịch Họa trỗi dậy trên hòn đảo Isola Sacra, bạn vào vai một chiến binh thánh chiến Cerim mang sứ mệnh tiêu diệt đại dịch giữa những âm mưu chính trị đẫm máu.",
       "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/No.Rest.for.the.Wicked.Vi.t.Hoa.rar",
-      "updateNote": "Phát hành bản thử nghiệm kỹ thuật (PoC) Việt hóa No Rest for the Wicked qua BepInEx 6 IL2CPP (Menu chính, Cài đặt + 4 font 134/134 dấu Việt).",
+      "updateNote": "Phát hành bản Việt hóa hoàn chỉnh 100% cho No Rest for the Wicked (hơn 14.000 dòng, ~136.200 từ) kèm 2 font gốc Arcon-Regular & Marcellus SC chế dấu 134/134.",
       "gameUrl": "https://store.steampowered.com/app/1371980/"
     },
     {
