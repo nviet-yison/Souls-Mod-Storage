@@ -1140,7 +1140,7 @@
     {
       "id": "er_sword_heart_shura_vnm",
       "name": "Sword Heart Shura",
-      "version": "v0.4.1",
+      "version": "v0.4.6",
       "tag": "TOTAL COMBAT REMAKE",
       "category": "elden-ring",
       "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/er_shura.jpg",
@@ -1157,25 +1157,28 @@
         "Anime Action"
       ],
       "highlights": [
-        "Đại tu hoàn toàn hệ thống chiến đấu của Elden Ring theo phong cách kiếm thuật tốc độ cao kiểu Sekiro.",
-        "Cơ chế Đỡ đòn (Deflect), thế thu kiếm (Sheathed Stance) có khung phản đòn và chuỗi combo liên hoàn mượt mà.",
-        "Tích hợp sẵn chế độ Boss Rush ngay tại Điểm Ân Sủng để tái đấu mọi con trùm bất kỳ lúc nào."
+        "Dựng mới hoàn toàn bản Việt hóa v0.4.6 từ nền Base VN đã vá sạch 289 dòng sót tiếng Anh, phủ đủ 33.987 dòng trong 128 tệp FMG.",
+        "Chuyển ngữ trọn bộ Hướng Dẫn Sử Dụng Vũ Khí tại Grace (Nioh Style, Deflect, Clash, Counter, Nhảy Đôi, combo từng vũ khí) và toàn bộ chế độ Boss Rush cùng Menu Hồi Sinh Boss.",
+        "Cập nhật đủ 42 kỹ năng, Ash of War và vũ khí DLC làm lại của v0.4.6 (Dryleaf Gale, Eightfold Strike, Afterimage, Drunken Moon, Black Steel Staff...) kèm bộ 5 font.gfx sạch gọn 9.4 MB."
       ],
       "translationScope": [
-        "Menu Boss Rush & Tùy chọn chiến đấu",
-        "Mô tả thế kiếm & Kỹ năng Deflect",
-        "Vũ khí, Vật phẩm & Hiệu ứng mới",
-        "Đồng bộ đầy đủ cùng văn bản gốc"
+        "100% Hướng Dẫn Sử Dụng Vũ Khí, Võ Kỹ & Cơ Chế Chiến Đấu tại Grace",
+        "Toàn bộ Chế độ Boss Rush, Phần thưởng qua màn & Menu Hồi Sinh Boss",
+        "42 Kỹ năng, Ash of War & Vũ khí DLC làm lại cùng mô tả Class Dryleaf Sect",
+        "Bản dịch nền Elden Ring + DLC SOTE chuẩn hóa kèm bộ 5 font.gfx Việt hóa"
       ],
-      "requirements": "Elden Ring + Mod Sword Heart Shura",
-      "updatedAt": "10/2026",
+      "requirements": "Elden Ring (1.17.2) + Mod Sword Heart Shura v0.4.6",
+      "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 1,
-      "sizeLabel": "12.0 MB",
+      "sizeLabel": "9.4 MB",
       "description": "Sword Heart Shura (Total Combat Remake) biến Elden Ring thành một tựa game hành động kiếm thuật nhịp độ siêu nhanh. Kết hợp tinh hoa đỡ đòn của Sekiro cùng hệ thống combo hoa mỹ, bản mod mang đến cảm giác chạm kiếm cực kỳ đã tay cùng chế độ Boss Rush tích hợp.",
-      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Sword.Heart.Shura.Vi.t.Hoa.rar",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Sword.Heart.Shura.v0.4.6.Vi.t.Hoa.rar",
       "gameUrl": "https://store.steampowered.com/app/1245620/",
-      "modUrl": "https://www.nexusmods.com/eldenring/mods/7764"
+      "modUrl": "https://www.nexusmods.com/eldenring/mods/7764",
+      "previousVersion": "v0.4.1",
+      "baseDownloads": 2,
+      "updateNote": "Nâng cấp hoàn chỉnh lên Sword Heart Shura v0.4.6: dịch mới trọn bộ Hướng Dẫn Vũ Khí, Boss Rush, 42 kỹ năng/vũ khí DLC mới, vá 289 dòng sót Base VN và rút gọn gói xuống còn 9.4 MB."
     },
     {
       "id": "er_elden_vins_vnm",
