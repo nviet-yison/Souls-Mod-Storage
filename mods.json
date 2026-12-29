@@ -3,6 +3,47 @@
   "updatedAt": "2026-12-29",
   "items": [
     {
+      "id": "er_age_of_night_vnm",
+      "name": "The Age of Night",
+      "version": "v1.6.0",
+      "tag": "NIGHTREIGN OVERHAUL",
+      "category": "elden-ring",
+      "poster": "https://staticdelivery.nexusmods.com/mods/4333/images/11844/11844-1796681798-2129029372.png",
+      "gallery": [
+        "https://staticdelivery.nexusmods.com/mods/4333/images/11844/11844-1796681798-2129029372.png",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/ss_0b9594934db8a1457c915e200f9d0d9b447a3df4.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/ss_802cd66236d951fba204fb9980e2c0c9213a264c.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_c97bcad291f4f45d4be4594f34bd78921d961099.1920x1080.jpg"
+      ],
+      "features": [
+        "Boss Nightreign",
+        "Boss Dark Souls III",
+        "Cốt Truyện Mới",
+        "Hỗ Trợ DLC SOTE"
+      ],
+      "highlights": [
+        "Việt hóa trọn vẹn 33.909 dòng trong 128 tệp FMG (item_dlc02 + menu_dlc02), gồm toàn bộ 175 chuỗi độc nhất của The Age of Night v1.6.0 và kế thừa nền Base VN đã vá sạch 289 lỗi sót tiếng Anh.",
+        "Chuyển ngữ đầy đủ hệ thống cuộn giấy cốt truyện và chỉ đường Nightreign, Mảnh Đêm, Hồi ức cùng vũ khí và kỹ năng Nightlord, bộ giáp Slave Knight Gael, Hộ phù Surge Sprint và thoại Duchess.",
+        "Đóng gói gọn 9.1 MB kèm bộ 5 tệp font.gfx Việt hóa đủ dấu sắc nét, tự nhận diện thư mục mod của TheAgeOfNight (Mod Engine 3) và cài đặt hoặc gỡ sạch 1-click qua Funtan."
+      ],
+      "translationScope": [
+        "100% Cuộn giấy cốt truyện, chỉ đường tiến trình & Mảnh Đêm của Nightlord",
+        "Toàn bộ Vũ khí, Kỹ năng Nightlord (Heolstor, Gladius, Fulghor, Gnoster...) & Bộ giáp Gael",
+        "Đầy đủ Hộ phù cơ chế mới (Surge Sprint, né nhanh), Thoại Duchess & Thông điệp hướng dẫn",
+        "Bản dịch nền Elden Ring + DLC SOTE chuẩn hóa kèm bộ 5 font.gfx Việt hóa"
+      ],
+      "requirements": "Elden Ring (1.17.2) + Mod The Age of Night v1.6.0 & Mod Engine 3",
+      "updatedAt": "12/2026",
+      "translator": ".Nviet",
+      "downloads": 0,
+      "sizeLabel": "9.1 MB",
+      "description": "The Age of Night là bản mod đại tu đưa Màn Đêm của Nightreign tràn ngập Lands Between nhiều năm sau sự kiện gốc. Các Nightlord cùng dàn Boss kinh điển của Dark Souls III (Gael, Soul of Cinder, Champion Gundyr, Nameless King) thế chỗ những Boss cũ kèm đầy đủ hoạt ảnh, hiệu ứng và nhạc nền riêng, đi cùng hệ thống cuộn giấy dẫn cốt truyện và tiến trình khám phá làm mới hoàn toàn.",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/The.Age.of.Night.v1.6.0.Vi.t.Hoa.rar",
+      "updateNote": "Phát hành bản Việt hóa hoàn chỉnh 100% cho The Age of Night v1.6.0 (33.909 dòng, trọn bộ cốt truyện Nightreign, Boss DS3 & bộ 5 font.gfx chuẩn).",
+      "gameUrl": "https://store.steampowered.com/app/1245620/",
+      "modUrl": "https://www.nexusmods.com/eldenring/mods/11844"
+    },
+    {
       "id": "er_garden_of_eyes_vnm",
       "name": "The Garden of Eyes Overhaul",
       "version": "v1.1.41",
@@ -1013,7 +1054,7 @@
     {
       "id": "er_tarnished_edition_vnm",
       "name": "Elden Ring: Tarnished Edition (ERTE)",
-      "version": "v36.3",
+      "version": "v36.5",
       "tag": "HARDCORE OVERHAUL",
       "category": "elden-ring",
       "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/Tarnished%20edition.jpg",
@@ -1024,31 +1065,34 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778580/ss_9769407281276d7fd76d6221fe83c05defb0b998.1920x1080.jpg"
       ],
       "features": [
-        "ERTE v36.3",
+        "ERTE v36.5",
         "Cân Bằng Chiến Đấu",
         "Chế Tạo Mới",
         "Vật Phẩm Mới"
       ],
       "highlights": [
         "Tái cấu trúc hệ thống phân bổ vật phẩm, chỉ số sát thương và cơ chế kháng đòn của giáp trụ.",
-        "Bổ sung công thức chế tạo, vật phẩm chiến thuật và điều chỉnh sâu nhịp độ các trận đấu trùm.",
-        "Bản dịch v36.3 trình bày rõ ràng mọi thay đổi chỉ số để người chơi dễ dàng tính toán build."
+        "Bổ sung công thức chế tạo, vật phẩm chiến thuật, Class khởi đầu Monk và điều chỉnh sâu nhịp độ các trận đấu Boss.",
+        "Bản dịch v36.5 trình bày rõ ràng mọi thay đổi chỉ số, đồng bộ 12 biến thể rèn Golem Greatbow và khôi phục mô tả Erdtree Greatshield."
       ],
       "translationScope": [
-        "Vật phẩm & Công thức chế tạo mới",
-        "Chỉ số vũ khí, Giáp & Hiệu ứng",
-        "Thông số cân bằng chiến đấu v36.3",
-        "Menu & Bản dịch nền chuẩn hóa"
+        "Vật phẩm, Class khởi đầu Monk & Công thức chế tạo mới",
+        "Chỉ số vũ khí, Giáp & Hiệu ứng (đồng bộ Golem Greatbow & Erdtree Greatshield)",
+        "Thông số cân bằng chiến đấu v36.5",
+        "Menu & Bản dịch nền chuẩn hóa kèm bộ 5 font.gfx sạch"
       ],
-      "requirements": "Elden Ring + Mod ERTE v36.3",
-      "updatedAt": "11/2026",
+      "requirements": "Elden Ring (1.17.2) + Mod ERTE v36.5 & Mod Engine 3",
+      "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 0,
       "sizeLabel": "10.2 MB",
       "description": "Elden Ring: Tarnished Edition (ERTE) là bản mod tập trung tinh chỉnh độ khó, cân bằng chiến đấu và làm mới lộ trình khám phá. Mọi món trang bị, vật phẩm chế tạo và phản hồi chiến đấu đều được trau chuốt lại để mang đến thử thách chiến thuật đúng nghĩa.",
-      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/ERTE.v36.3.Vi.t.Hoa.rar",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/ERTE.v36.5.Vi.t.Hoa.rar",
       "gameUrl": "https://store.steampowered.com/app/1245620/",
-      "modUrl": "https://www.nexusmods.com/eldenring/mods/2747"
+      "modUrl": "https://www.nexusmods.com/eldenring/mods/2747",
+      "previousVersion": "v36.3",
+      "baseDownloads": 2,
+      "updateNote": "Cập nhật lên ERTE v36.5: bổ sung Class khởi đầu mới Monk, đồng bộ 12 biến thể rèn Golem Greatbow, khôi phục mô tả 12 biến thể Erdtree Greatshield và chuẩn hóa lại một số chi tiết nhỏ."
     },
     {
       "id": "er_graceborne_vnm",
