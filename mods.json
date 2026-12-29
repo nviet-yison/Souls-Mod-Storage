@@ -1,7 +1,53 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-29",
   "items": [
+    {
+      "id": "queens_domain_vnm",
+      "name": "Queen's Domain",
+      "version": "v1.0",
+      "tag": "RETRO ACTION RPG",
+      "category": "other",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/d4f61bb616a1049f30dbbce65a8ec1f65934dbbd/capsule_616x353_2x.jpg",
+      "gallery": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/d4f61bb616a1049f30dbbce65a8ec1f65934dbbd/capsule_616x353_2x.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/d5d3eed2239ee8c3b218ee19e93d185d21ad17f0/ss_d5d3eed2239ee8c3b218ee19e93d185d21ad17f0.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/80fc7a0150f0e223c15771c170e1785e177fdce0/ss_80fc7a0150f0e223c15771c170e1785e177fdce0.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/d5a66c6f6124771268e892b624d81ba8d80e8d20/ss_d5a66c6f6124771268e892b624d81ba8d80e8d20.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/cebd8ec0eead3f1f81591c1eae7d9b49169a6a07/ss_cebd8ec0eead3f1f81591c1eae7d9b49169a6a07.1920x1080.jpg"
+      ],
+      "features": [
+        "Hành Động RPG",
+        "Dark Fantasy",
+        "Góc Nhìn Thứ Nhất",
+        "Phong Cách Retro"
+      ],
+      "highlights": [
+        "Chuyển ngữ trọn vẹn 100% hơn 2.340 dòng nội dung (~32.500 từ) theo văn phong thuần Việt tự nhiên, dễ hiểu, bao phủ toàn bộ cốt truyện, 4 kết thúc, sách cổ, hội thoại NPC và sổ quái vật.",
+        "Tích hợp trọn bộ font tiếng Việt Spectral (Regular, Light, LightItalic, cân đúng cỡ khung sách Silver) cùng Be Vietnam Pro đầy đủ 134/134 dấu sắc nét.",
+        "Đóng gói cực gọn trong duy nhất 1 tệp .pak (0.4 MB), không chạm sửa dữ liệu gốc của game, cài đặt và gỡ sạch 1-click qua Funtan."
+      ],
+      "translationScope": [
+        "100% Cốt truyện, 4 Kết thúc, Hội thoại NPC & Sách cổ Lore",
+        "Toàn bộ Vũ khí, Phụ kiện, Vật phẩm, Chìa khóa & Thử thách",
+        "Đầy đủ Giao diện, Tùy chọn, Hướng dẫn, Nhật ký & Sổ Quái Vật",
+        "Bộ font tiếng Việt Spectral & Be Vietnam Pro đủ dấu 134/134"
+      ],
+      "requirements": "Game gốc Queen's Domain (PC / Steam)",
+      "updatedAt": "12/2026",
+      "translator": ".Nviet",
+      "downloads": 0,
+      "sizeLabel": "0.4 MB",
+      "expectedFiles": [
+        "QueensDomain.exe"
+      ],
+      "steamAppId": 1799840,
+      "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/1799840/93229420/5562e283f697bd173d8bed1263923f221bd40d52/1797336463/hls_264_master.m3u8",
+      "description": "Queen's Domain là tựa game nhập vai hành động góc nhìn thứ nhất mang đậm tinh thần cổ điển của dòng King's Field. Trong vai Hoàng tử Beruim đặt chân lên hòn đảo bí ẩn Neasied để tìm kiếm phụ hoàng, bạn sẽ khám phá thế giới liên thông rộng lớn chứa đầy bí mật, thu thập hàng chục loại vũ khí ma pháp cùng Thánh Kiếm Endu và đối đầu Nữ hoàng Siraatsu.",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Queen.s.Domain.Vi.t.Hoa.rar",
+      "updateNote": "Phát hành bản Việt hóa hoàn chỉnh 100% cho Queen's Domain (~2.340 dòng) kèm bộ font tiếng Việt Spectral & Be Vietnam Pro cân cỡ chuẩn.",
+      "gameUrl": "https://store.steampowered.com/app/1799840/"
+    },
     {
       "id": "nrftw_vnm",
       "name": "No Rest for the Wicked",
