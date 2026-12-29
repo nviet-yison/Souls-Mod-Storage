@@ -5,7 +5,7 @@
     {
       "id": "er_garden_of_eyes_vnm",
       "name": "The Garden of Eyes Overhaul",
-      "version": "2026",
+      "version": "v1.1.41",
       "tag": "MASSIVE OVERHAUL",
       "category": "elden-ring",
       "poster": "https://i.ytimg.com/vi/9TDRZTmXAS4/maxresdefault.jpg",
@@ -22,7 +22,7 @@
         "Hỗ Trợ DLC SOTE"
       ],
       "highlights": [
-        "Việt hóa trọn vẹn 35.947 dòng trong 128 tệp FMG (item_dlc02 + menu_dlc02), gồm toàn bộ gần 3.000 chuỗi mới của bản đại tu The Garden of Eyes 2026 và vá sạch 289 dòng sót tiếng Anh trong Base VN cũ.",
+        "Việt hóa trọn vẹn 35.947 dòng trong 128 tệp FMG (item_dlc02 + menu_dlc02), gồm toàn bộ gần 3.000 chuỗi mới của bản đại tu The Garden of Eyes v1.1.41 và vá sạch 289 dòng sót tiếng Anh trong Base VN cũ.",
         "Văn phong thuần Việt tự nhiên, dễ hiểu sát Elden Ring Base VN; giữ chuẩn tiếng Anh cho tên Boss, 3 Class khởi đầu mới, tên vùng đất, Banner và tên kỹ năng sau Kỹ Năng Đặc Biệt / Kỹ năng.",
         "Đóng gói gọn 9.2 MB kèm bộ 5 tệp font.gfx Việt hóa đủ dấu sắc nét, tự nhận diện thư mục TheGardenOfEyes2026 (Mod Engine 3) và cài đặt hoặc gỡ sạch 1-click qua Funtan."
       ],
@@ -32,14 +32,14 @@
         "Đầy đủ Hội thoại NPC, Boss mới (Miquella, Cảng Tidetail...), Hướng dẫn & Thông điệp bản đồ",
         "Menu tính năng mod (Hồi sinh Boss, Chế Độ Nửa Đêm, Ẩn Mũ...) + bộ 5 font.gfx chuẩn"
       ],
-      "requirements": "Elden Ring (1.17.2) + Mod The Garden of Eyes Overhaul (2026) & Mod Engine 3",
+      "requirements": "Elden Ring (1.17.2) + Mod The Garden of Eyes Overhaul v1.1.41 & Mod Engine 3",
       "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 0,
       "sizeLabel": "9.2 MB",
       "description": "The Garden of Eyes Overhaul là bản đại tu đồ sộ bậc nhất cho Elden Ring (hỗ trợ cả DLC Shadow of the Erdtree), bổ sung hàng loạt Boss hoàn toàn mới và phiên bản Elden cường hóa, các vùng đất mở rộng như The Zenith of Time, 3 Class khởi đầu mới, hệ thống súng và vũ khí biến hình phong cách Bloodborne, thú cưỡi mới, chế độ Nửa Đêm cùng hàng trăm trang bị và phép thuật độc quyền.",
       "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/The.Garden.of.Eyes.Overhaul.Vi.t.Hoa.rar",
-      "updateNote": "Phát hành bản Việt hóa hoàn chỉnh 100% cho The Garden of Eyes Overhaul 2026 (35.947 dòng, kèm vá sạch 289 dòng sót Base VN và bộ 5 font.gfx chuẩn).",
+      "updateNote": "Phát hành bản Việt hóa hoàn chỉnh 100% cho The Garden of Eyes Overhaul v1.1.41 (35.947 dòng, kèm vá sạch 289 dòng sót Base VN và bộ 5 font.gfx chuẩn).",
       "gameUrl": "https://store.steampowered.com/app/1245620/",
       "modUrl": "https://drive.google.com/file/d/1cuxROdhhYXpdo2B2U3Yzi4m2aAZtLwZd/view?usp=drivesdk"
     },
