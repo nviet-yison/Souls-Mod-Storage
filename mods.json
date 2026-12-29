@@ -925,7 +925,7 @@
     {
       "id": "er_convergence_vnm",
       "name": "The Convergence",
-      "version": "v3.0.4",
+      "version": "v3.0.4.2",
       "tag": "MAJOR OVERHAUL",
       "category": "elden-ring",
       "poster": "https://raw.githubusercontent.com/nviet-yison/Souls-Mod-Storage/main/images/nx_convergence.jpg",
@@ -953,17 +953,18 @@
         "Hệ thống Đá Khắc (Remnants) & Chế tạo",
         "Gộp chuẩn cùng bản dịch gốc + DLC"
       ],
-      "requirements": "Elden Ring + Mod The Convergence v3.0.4",
-      "updatedAt": "11/2026",
+      "requirements": "Elden Ring (1.17.2) + Mod The Convergence v3.0.4.2",
+      "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 11,
-      "sizeLabel": "28.3 MB",
+      "sizeLabel": "9.2 MB",
       "description": "The Convergence là một trong những bản đại tu quy mô và công phu nhất từng được tạo ra cho Elden Ring. Bản mod tái định nghĩa hoàn toàn trải nghiệm nhập vai với hàng chục lớp nhân vật độc đáo, kho phép thuật đồ sộ, bản đồ cải tổ cùng cơ chế tiến trình mở giúp mỗi lần chơi lại đều mới mẻ.",
-      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/The.Convergence.3.0.4.Vi.t.Hoa.B.i.Nviet.rar",
-      "previousVersion": "v3.0.2",
-      "updateNote": "Cập nhật lên The Convergence v3.0.4 với đầy đủ class, phép thuật và đá khắc mới.",
+      "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/The.Convergence.3.0.4.2.Vi.t.Hoa.rar",
+      "previousVersion": "v3.0.4",
+      "updateNote": "Cập nhật lên The Convergence v3.0.4.2: đồng bộ 25 tên mới (cặp Boss đôi, Scattershot Claws, Gold Tattoo), sửa trọn bộ 406 mục mô tả/chỉ số lệch bản gốc (Memory of Grace, Cerulean Hidden Tear, 85 Ash of War, 32 kỹ năng ArtsCaption...), vá 190 dòng sót Base VN, dọn sạch 34 ký tự ẩn và rút gọn dung lượng gói xuống còn 9.2 MB.",
       "gameUrl": "https://store.steampowered.com/app/1245620/",
-      "modUrl": "https://www.nexusmods.com/eldenring/mods/3419"
+      "modUrl": "https://www.nexusmods.com/eldenring/mods/3419",
+      "baseDownloads": 12
     },
     {
       "id": "er_golden_age_vnm",
