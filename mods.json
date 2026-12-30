@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-31",
   "items": [
     {
       "id": "er_age_of_night_vnm",
@@ -553,6 +553,7 @@
       "updatedAt": "12/2026",
       "translator": ".Nviet",
       "downloads": 0,
+      "baseDownloads": 2,
       "sizeLabel": "1.3 MB",
       "expectedFiles": [
         "DarkSoulsII.exe"
@@ -561,7 +562,7 @@
       "previewVideo": "https://video.akamai.steamstatic.com/store_trailers/335300/33751/7a8e1d6308ff52d37af1e4bcc3d6747de2bd9cc8/1750510549/hls_264_master.m3u8",
       "description": "Phiên bản hoàn chỉnh nhất của Dark Souls II, bao gồm trò chơi gốc đã đại tu toàn diện cùng trọn bộ 3 bản mở rộng The Lost Crowns. Hóa thân thành Kẻ Mang Lời Nguyền (Bearer of the Curse) đặt chân đến vương quốc Drangleic đổ nát để tìm kiếm cách phá giải dấu ấn Bất Tử.",
       "download_url": "https://github.com/nviet-yison/Souls-Mod-Storage/releases/download/v1.0/Dark.Souls.2.Vi.t.Hoa.rar",
-      "updateNote": "Phát hành gói Việt hóa Dark Souls II: Scholar of the First Sin (đóng gói sẵn Mod Engine & font).",
+      "updateNote": "Rà soát và vá 167 dòng dịch lệch ngữ cảnh (Leave → Đặt xuống, Truyền thuộc tính, phím Delete, thanh tạo nhân vật, Flame Butterfly, thống nhất xâm nhập...).",
       "gameUrl": "https://store.steampowered.com/app/335300/"
     },
     {
